@@ -1,0 +1,21 @@
+2* ultrasonic sensor ( HC-SR04 Ultrasonic Sensor Detector 3.3V-5V )
+
+2- servo motor ( SG90 Micro Servo 180 Degree ) 
+
+3-  motor driver ( L293 Motor Driver Shield ) 
+
+4-  chassis with motors and wheels (Makers) 
+
+5- 2*lithium batteries  (18650)
+
+6- charging module ( 
+
+7- TIMER1 -> ECHO / BOTH TIMER0 and TIEMR2 for Motors 
+
+#############################################
+
+
+libraries :
+
+DIO(done) , ADC(done) , Ultrasonic ,  motors , LCD(done)  , LED (done) 
+

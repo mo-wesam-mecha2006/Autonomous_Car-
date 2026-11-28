@@ -1,0 +1,30 @@
+{
+    "configurations": [
+        {
+            "name": "Win32",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "C:/Users/LEGION/.mchp_packs/Microchip/ATmega_DFP/3.6.299/include"
+            ],
+            "defines": [
+                "_DEBUG",
+                "UNICODE",
+                "_UNICODE",
+                "__AVR_ATmega32__"
+            ],
+            "compilerPath": "C:\\Users\\LEGION\\Desktop\\all in one\\Emb\\avr8-gnu-toolchain-win32_x86_64\\bin\\avr-gcc.exe",
+            "cStandard": "gnu23",
+            "cppStandard": "gnu++20",
+            "intelliSenseMode": "windows-gcc-x64",
+            "configurationProvider": "microchip.mplab-clangd",
+            "compilerArgs": [
+                "-mmcu=atmega32a",
+                "-D__ATmega32A__"
+            ],
+            "compileCommands": [
+                "C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/_build/Autonomous_Car/default/compile_commands.json"
+            ]
+        }
+    ],
+    "version": 4
+}

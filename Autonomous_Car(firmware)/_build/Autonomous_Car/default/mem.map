@@ -1,0 +1,770 @@
+Archive member included to satisfy reference by file (symbol)
+
+c:/users/legion/.mplab/app-finder/apps/avr-gcc/v7.3.0/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_udivmodsi4.o)
+                              CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/SERVO/SERVO.c.o (__udivmodsi4)
+c:/users/legion/.mplab/app-finder/apps/avr-gcc/v7.3.0/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_exit.o)
+                              C:/Users/LEGION/.mchp_packs/Microchip/ATmega_DFP/3.6.299/gcc/dev/atmega32a/avr5/crtatmega32a.o (exit)
+c:/users/legion/.mplab/app-finder/apps/avr-gcc/v7.3.0/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_copy_data.o)
+                              CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/main.c.o (__do_copy_data)
+c:/users/legion/.mplab/app-finder/apps/avr-gcc/v7.3.0/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_clear_bss.o)
+                              CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/Motors/Motors.c.o (__do_clear_bss)
+c:/users/legion/.mplab/app-finder/apps/avr-gcc/v7.3.0/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_umulhisi3.o)
+                              CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/SERVO/SERVO.c.o (__umulhisi3)
+
+Discarded input sections
+
+ .data          0x0000000000000000        0x0 C:/Users/LEGION/.mchp_packs/Microchip/ATmega_DFP/3.6.299/gcc/dev/atmega32a/avr5/crtatmega32a.o
+ .bss           0x0000000000000000        0x0 C:/Users/LEGION/.mchp_packs/Microchip/ATmega_DFP/3.6.299/gcc/dev/atmega32a/avr5/crtatmega32a.o
+ .text          0x0000000000000000        0x0 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/LCD/LCD.c.o
+ .data          0x0000000000000000        0x0 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/LCD/LCD.c.o
+ .bss           0x0000000000000000        0x0 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/LCD/LCD.c.o
+ .text.lcd_create_char
+                0x0000000000000000       0x20 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/LCD/LCD.c.o
+ .text.LCD_Gotoxy
+                0x0000000000000000       0x2a CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/LCD/LCD.c.o
+ .text.LCD_Read_Char
+                0x0000000000000000       0x40 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/LCD/LCD.c.o
+ .text          0x0000000000000000        0x0 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/LED/LED.c.o
+ .data          0x0000000000000000        0x0 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/LED/LED.c.o
+ .bss           0x0000000000000000        0x0 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/LED/LED.c.o
+ .text.LED_init
+                0x0000000000000000        0x8 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/LED/LED.c.o
+ .text.LED_on   0x0000000000000000        0x6 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/LED/LED.c.o
+ .text.LED_off  0x0000000000000000        0x6 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/LED/LED.c.o
+ .text.LED_toggle
+                0x0000000000000000        0x6 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/LED/LED.c.o
+ .debug_info    0x0000000000000000      0x27a CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/LED/LED.c.o
+ .debug_abbrev  0x0000000000000000       0xa5 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/LED/LED.c.o
+ .debug_loc     0x0000000000000000       0x84 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/LED/LED.c.o
+ .debug_aranges
+                0x0000000000000000       0x38 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/LED/LED.c.o
+ .debug_ranges  0x0000000000000000       0x28 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/LED/LED.c.o
+ .debug_line    0x0000000000000000      0x125 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/LED/LED.c.o
+ .debug_str     0x0000000000000000      0x32e CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/LED/LED.c.o
+ .comment       0x0000000000000000       0x31 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/LED/LED.c.o
+ .debug_frame   0x0000000000000000       0x54 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/LED/LED.c.o
+ .text          0x0000000000000000        0x0 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/Motors/Motors.c.o
+ .data          0x0000000000000000        0x0 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/Motors/Motors.c.o
+ .bss           0x0000000000000000        0x0 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/Motors/Motors.c.o
+ .text.Reverse  0x0000000000000000       0x22 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/Motors/Motors.c.o
+ .text          0x0000000000000000        0x0 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/SERVO/SERVO.c.o
+ .data          0x0000000000000000        0x0 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/SERVO/SERVO.c.o
+ .bss           0x0000000000000000        0x0 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/SERVO/SERVO.c.o
+ .text          0x0000000000000000        0x0 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/ULTRASONIC/ULTRASONIC.c.o
+ .data          0x0000000000000000        0x0 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/ULTRASONIC/ULTRASONIC.c.o
+ .bss           0x0000000000000000        0x0 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/ULTRASONIC/ULTRASONIC.c.o
+ .text          0x0000000000000000        0x0 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/ADC/ADC.c.o
+ .data          0x0000000000000000        0x0 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/ADC/ADC.c.o
+ .bss           0x0000000000000000        0x0 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/ADC/ADC.c.o
+ .text.ADC_Start_Conversion
+                0x0000000000000000        0x4 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/ADC/ADC.c.o
+ .text.ADC_Read
+                0x0000000000000000        0xa CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/ADC/ADC.c.o
+ .text.ADC_Set_Reference
+                0x0000000000000000       0x12 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/ADC/ADC.c.o
+ .text.ADC_Set_Adjustment
+                0x0000000000000000       0x12 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/ADC/ADC.c.o
+ .text.ADC_Set_Prescaler
+                0x0000000000000000        0xc CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/ADC/ADC.c.o
+ .text.ADC_init
+                0x0000000000000000       0x1a CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/ADC/ADC.c.o
+ .debug_info    0x0000000000000000      0x244 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/ADC/ADC.c.o
+ .debug_abbrev  0x0000000000000000       0xf5 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/ADC/ADC.c.o
+ .debug_loc     0x0000000000000000       0x42 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/ADC/ADC.c.o
+ .debug_aranges
+                0x0000000000000000       0x48 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/ADC/ADC.c.o
+ .debug_ranges  0x0000000000000000       0x38 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/ADC/ADC.c.o
+ .debug_line    0x0000000000000000      0x1a3 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/ADC/ADC.c.o
+ .debug_str     0x0000000000000000      0x3ab CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/ADC/ADC.c.o
+ .comment       0x0000000000000000       0x31 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/ADC/ADC.c.o
+ .debug_frame   0x0000000000000000       0x74 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/ADC/ADC.c.o
+ .text          0x0000000000000000        0x0 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/DIO/DIO.C.o
+ .data          0x0000000000000000        0x0 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/DIO/DIO.C.o
+ .bss           0x0000000000000000        0x0 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/DIO/DIO.C.o
+ .text.DIO_Pin_toggle
+                0x0000000000000000       0x72 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/DIO/DIO.C.o
+ .text.DIO_Pin_write
+                0x0000000000000000      0x106 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/DIO/DIO.C.o
+ .text          0x0000000000000000        0x0 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/TIMER/TIMER0/TIMER0.c.o
+ .data          0x0000000000000000        0x0 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/TIMER/TIMER0/TIMER0.c.o
+ .bss           0x0000000000000000        0x0 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/TIMER/TIMER0/TIMER0.c.o
+ .text.Set_TIMER0_Prescaler
+                0x0000000000000000        0xa CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/TIMER/TIMER0/TIMER0.c.o
+ .text.Set_TIMER0_Mode
+                0x0000000000000000        0xa CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/TIMER/TIMER0/TIMER0.c.o
+ .text.Set_TIMER0_Compare_OUT
+                0x0000000000000000        0xa CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/TIMER/TIMER0/TIMER0.c.o
+ .text          0x0000000000000000        0x0 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/TIMER/TIMER1/TIMER1.c.o
+ .data          0x0000000000000000        0x0 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/TIMER/TIMER1/TIMER1.c.o
+ .bss           0x0000000000000000        0x0 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/TIMER/TIMER1/TIMER1.c.o
+ .text.TIMER1B_Init
+                0x0000000000000000       0x44 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/TIMER/TIMER1/TIMER1.c.o
+ .text.TIMER1A_Duty_cycle
+                0x0000000000000000       0x3c CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/TIMER/TIMER1/TIMER1.c.o
+ .text.TIMER1B_Duty_cycle
+                0x0000000000000000       0x3c CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/TIMER/TIMER1/TIMER1.c.o
+ .text          0x0000000000000000        0x0 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/TIMER/TIMER2/TIMER2.c.o
+ .data          0x0000000000000000        0x0 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/TIMER/TIMER2/TIMER2.c.o
+ .bss           0x0000000000000000        0x0 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/TIMER/TIMER2/TIMER2.c.o
+ .text.Set_TIMER2_Prescaler
+                0x0000000000000000        0xa CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/TIMER/TIMER2/TIMER2.c.o
+ .text.Set_TIMER2_Mode
+                0x0000000000000000        0xa CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/TIMER/TIMER2/TIMER2.c.o
+ .text.Set_TIMER2_Compare_OUT
+                0x0000000000000000        0xa CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/TIMER/TIMER2/TIMER2.c.o
+ .text          0x0000000000000000        0x0 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/main.c.o
+ .data          0x0000000000000000        0x0 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/main.c.o
+ .bss           0x0000000000000000        0x0 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/main.c.o
+ .text          0x0000000000000000        0x0 c:/users/legion/.mplab/app-finder/apps/avr-gcc/v7.3.0/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_udivmodsi4.o)
+ .data          0x0000000000000000        0x0 c:/users/legion/.mplab/app-finder/apps/avr-gcc/v7.3.0/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_udivmodsi4.o)
+ .bss           0x0000000000000000        0x0 c:/users/legion/.mplab/app-finder/apps/avr-gcc/v7.3.0/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_udivmodsi4.o)
+ .text.libgcc.mul
+                0x0000000000000000        0x0 c:/users/legion/.mplab/app-finder/apps/avr-gcc/v7.3.0/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_udivmodsi4.o)
+ .text.libgcc   0x0000000000000000        0x0 c:/users/legion/.mplab/app-finder/apps/avr-gcc/v7.3.0/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_udivmodsi4.o)
+ .text.libgcc.prologue
+                0x0000000000000000        0x0 c:/users/legion/.mplab/app-finder/apps/avr-gcc/v7.3.0/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_udivmodsi4.o)
+ .text.libgcc.builtins
+                0x0000000000000000        0x0 c:/users/legion/.mplab/app-finder/apps/avr-gcc/v7.3.0/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_udivmodsi4.o)
+ .text.libgcc.fmul
+                0x0000000000000000        0x0 c:/users/legion/.mplab/app-finder/apps/avr-gcc/v7.3.0/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_udivmodsi4.o)
+ .text.libgcc.fixed
+                0x0000000000000000        0x0 c:/users/legion/.mplab/app-finder/apps/avr-gcc/v7.3.0/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_udivmodsi4.o)
+ .text          0x0000000000000000        0x0 c:/users/legion/.mplab/app-finder/apps/avr-gcc/v7.3.0/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_exit.o)
+ .data          0x0000000000000000        0x0 c:/users/legion/.mplab/app-finder/apps/avr-gcc/v7.3.0/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_exit.o)
+ .bss           0x0000000000000000        0x0 c:/users/legion/.mplab/app-finder/apps/avr-gcc/v7.3.0/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_exit.o)
+ .text.libgcc.mul
+                0x0000000000000000        0x0 c:/users/legion/.mplab/app-finder/apps/avr-gcc/v7.3.0/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_exit.o)
+ .text.libgcc.div
+                0x0000000000000000        0x0 c:/users/legion/.mplab/app-finder/apps/avr-gcc/v7.3.0/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_exit.o)
+ .text.libgcc   0x0000000000000000        0x0 c:/users/legion/.mplab/app-finder/apps/avr-gcc/v7.3.0/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_exit.o)
+ .text.libgcc.prologue
+                0x0000000000000000        0x0 c:/users/legion/.mplab/app-finder/apps/avr-gcc/v7.3.0/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_exit.o)
+ .text.libgcc.builtins
+                0x0000000000000000        0x0 c:/users/legion/.mplab/app-finder/apps/avr-gcc/v7.3.0/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_exit.o)
+ .text.libgcc.fmul
+                0x0000000000000000        0x0 c:/users/legion/.mplab/app-finder/apps/avr-gcc/v7.3.0/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_exit.o)
+ .text.libgcc.fixed
+                0x0000000000000000        0x0 c:/users/legion/.mplab/app-finder/apps/avr-gcc/v7.3.0/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_exit.o)
+ .text          0x0000000000000000        0x0 c:/users/legion/.mplab/app-finder/apps/avr-gcc/v7.3.0/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_copy_data.o)
+ .data          0x0000000000000000        0x0 c:/users/legion/.mplab/app-finder/apps/avr-gcc/v7.3.0/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_copy_data.o)
+ .bss           0x0000000000000000        0x0 c:/users/legion/.mplab/app-finder/apps/avr-gcc/v7.3.0/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_copy_data.o)
+ .text.libgcc.mul
+                0x0000000000000000        0x0 c:/users/legion/.mplab/app-finder/apps/avr-gcc/v7.3.0/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_copy_data.o)
+ .text.libgcc.div
+                0x0000000000000000        0x0 c:/users/legion/.mplab/app-finder/apps/avr-gcc/v7.3.0/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_copy_data.o)
+ .text.libgcc   0x0000000000000000        0x0 c:/users/legion/.mplab/app-finder/apps/avr-gcc/v7.3.0/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_copy_data.o)
+ .text.libgcc.prologue
+                0x0000000000000000        0x0 c:/users/legion/.mplab/app-finder/apps/avr-gcc/v7.3.0/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_copy_data.o)
+ .text.libgcc.builtins
+                0x0000000000000000        0x0 c:/users/legion/.mplab/app-finder/apps/avr-gcc/v7.3.0/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_copy_data.o)
+ .text.libgcc.fmul
+                0x0000000000000000        0x0 c:/users/legion/.mplab/app-finder/apps/avr-gcc/v7.3.0/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_copy_data.o)
+ .text.libgcc.fixed
+                0x0000000000000000        0x0 c:/users/legion/.mplab/app-finder/apps/avr-gcc/v7.3.0/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_copy_data.o)
+ .text          0x0000000000000000        0x0 c:/users/legion/.mplab/app-finder/apps/avr-gcc/v7.3.0/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_clear_bss.o)
+ .data          0x0000000000000000        0x0 c:/users/legion/.mplab/app-finder/apps/avr-gcc/v7.3.0/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_clear_bss.o)
+ .bss           0x0000000000000000        0x0 c:/users/legion/.mplab/app-finder/apps/avr-gcc/v7.3.0/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_clear_bss.o)
+ .text.libgcc.mul
+                0x0000000000000000        0x0 c:/users/legion/.mplab/app-finder/apps/avr-gcc/v7.3.0/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_clear_bss.o)
+ .text.libgcc.div
+                0x0000000000000000        0x0 c:/users/legion/.mplab/app-finder/apps/avr-gcc/v7.3.0/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_clear_bss.o)
+ .text.libgcc   0x0000000000000000        0x0 c:/users/legion/.mplab/app-finder/apps/avr-gcc/v7.3.0/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_clear_bss.o)
+ .text.libgcc.prologue
+                0x0000000000000000        0x0 c:/users/legion/.mplab/app-finder/apps/avr-gcc/v7.3.0/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_clear_bss.o)
+ .text.libgcc.builtins
+                0x0000000000000000        0x0 c:/users/legion/.mplab/app-finder/apps/avr-gcc/v7.3.0/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_clear_bss.o)
+ .text.libgcc.fmul
+                0x0000000000000000        0x0 c:/users/legion/.mplab/app-finder/apps/avr-gcc/v7.3.0/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_clear_bss.o)
+ .text.libgcc.fixed
+                0x0000000000000000        0x0 c:/users/legion/.mplab/app-finder/apps/avr-gcc/v7.3.0/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_clear_bss.o)
+ .text          0x0000000000000000        0x0 c:/users/legion/.mplab/app-finder/apps/avr-gcc/v7.3.0/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_umulhisi3.o)
+ .data          0x0000000000000000        0x0 c:/users/legion/.mplab/app-finder/apps/avr-gcc/v7.3.0/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_umulhisi3.o)
+ .bss           0x0000000000000000        0x0 c:/users/legion/.mplab/app-finder/apps/avr-gcc/v7.3.0/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_umulhisi3.o)
+ .text.libgcc.div
+                0x0000000000000000        0x0 c:/users/legion/.mplab/app-finder/apps/avr-gcc/v7.3.0/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_umulhisi3.o)
+ .text.libgcc   0x0000000000000000        0x0 c:/users/legion/.mplab/app-finder/apps/avr-gcc/v7.3.0/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_umulhisi3.o)
+ .text.libgcc.prologue
+                0x0000000000000000        0x0 c:/users/legion/.mplab/app-finder/apps/avr-gcc/v7.3.0/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_umulhisi3.o)
+ .text.libgcc.builtins
+                0x0000000000000000        0x0 c:/users/legion/.mplab/app-finder/apps/avr-gcc/v7.3.0/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_umulhisi3.o)
+ .text.libgcc.fmul
+                0x0000000000000000        0x0 c:/users/legion/.mplab/app-finder/apps/avr-gcc/v7.3.0/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_umulhisi3.o)
+ .text.libgcc.fixed
+                0x0000000000000000        0x0 c:/users/legion/.mplab/app-finder/apps/avr-gcc/v7.3.0/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_umulhisi3.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+text             0x0000000000000000 0x0000000000008000 xr
+data             0x0000000000800060 0x0000000000000800 rw !x
+eeprom           0x0000000000810000 0x0000000000000400 rw !x
+fuse             0x0000000000820000 0x0000000000000002 rw !x
+lock             0x0000000000830000 0x0000000000000400 rw !x
+signature        0x0000000000840000 0x0000000000000400 rw !x
+user_signatures  0x0000000000850000 0x0000000000000400 rw !x
+*default*        0x0000000000000000 0xffffffffffffffff
+
+Linker script and memory map
+
+LOAD C:/Users/LEGION/.mchp_packs/Microchip/ATmega_DFP/3.6.299/gcc/dev/atmega32a/avr5/crtatmega32a.o
+                0x0000000000000001                __MPLAB_BUILD = 0x1
+LOAD CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/LCD/LCD.c.o
+LOAD CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/LED/LED.c.o
+LOAD CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/Motors/Motors.c.o
+LOAD CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/SERVO/SERVO.c.o
+LOAD CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/ULTRASONIC/ULTRASONIC.c.o
+LOAD CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/ADC/ADC.c.o
+LOAD CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/DIO/DIO.C.o
+LOAD CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/TIMER/TIMER0/TIMER0.c.o
+LOAD CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/TIMER/TIMER1/TIMER1.c.o
+LOAD CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/TIMER/TIMER2/TIMER2.c.o
+LOAD CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/main.c.o
+START GROUP
+LOAD c:/users/legion/.mplab/app-finder/apps/avr-gcc/v7.3.0/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a
+LOAD c:/users/legion/.mplab/app-finder/apps/avr-gcc/v7.3.0/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avr5\libm.a
+LOAD c:/users/legion/.mplab/app-finder/apps/avr-gcc/v7.3.0/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/../../../../avr/lib/avr5\libc.a
+LOAD C:/Users/LEGION/.mchp_packs/Microchip/ATmega_DFP/3.6.299/gcc/dev/atmega32a/avr5\libatmega32a.a
+END GROUP
+                [0x0000000000000000]                __TEXT_REGION_ORIGIN__ = DEFINED (__TEXT_REGION_ORIGIN__)?__TEXT_REGION_ORIGIN__:0x0
+                [0x0000000000800060]                __DATA_REGION_ORIGIN__ = DEFINED (__DATA_REGION_ORIGIN__)?__DATA_REGION_ORIGIN__:0x800060
+                [0x0000000000008000]                __TEXT_REGION_LENGTH__ = DEFINED (__TEXT_REGION_LENGTH__)?__TEXT_REGION_LENGTH__:0x20000
+                [0x0000000000000800]                __DATA_REGION_LENGTH__ = DEFINED (__DATA_REGION_LENGTH__)?__DATA_REGION_LENGTH__:0xffa0
+                [0x0000000000000400]                __EEPROM_REGION_LENGTH__ = DEFINED (__EEPROM_REGION_LENGTH__)?__EEPROM_REGION_LENGTH__:0x10000
+                [0x0000000000000002]                __FUSE_REGION_LENGTH__ = DEFINED (__FUSE_REGION_LENGTH__)?__FUSE_REGION_LENGTH__:0x400
+                0x0000000000000400                __LOCK_REGION_LENGTH__ = DEFINED (__LOCK_REGION_LENGTH__)?__LOCK_REGION_LENGTH__:0x400
+                0x0000000000000400                __SIGNATURE_REGION_LENGTH__ = DEFINED (__SIGNATURE_REGION_LENGTH__)?__SIGNATURE_REGION_LENGTH__:0x400
+                0x0000000000000400                __USER_SIGNATURE_REGION_LENGTH__ = DEFINED (__USER_SIGNATURE_REGION_LENGTH__)?__USER_SIGNATURE_REGION_LENGTH__:0x400
+
+.hash
+ *(.hash)
+
+.dynsym
+ *(.dynsym)
+
+.dynstr
+ *(.dynstr)
+
+.gnu.version
+ *(.gnu.version)
+
+.gnu.version_d
+ *(.gnu.version_d)
+
+.gnu.version_r
+ *(.gnu.version_r)
+
+.rel.init
+ *(.rel.init)
+
+.rela.init
+ *(.rela.init)
+
+.rel.text
+ *(.rel.text)
+ *(.rel.text.*)
+ *(.rel.gnu.linkonce.t*)
+
+.rela.text
+ *(.rela.text)
+ *(.rela.text.*)
+ *(.rela.gnu.linkonce.t*)
+
+.rel.fini
+ *(.rel.fini)
+
+.rela.fini
+ *(.rela.fini)
+
+.rel.rodata
+ *(.rel.rodata)
+ *(.rel.rodata.*)
+ *(.rel.gnu.linkonce.r*)
+
+.rela.rodata
+ *(.rela.rodata)
+ *(.rela.rodata.*)
+ *(.rela.gnu.linkonce.r*)
+
+.rel.data
+ *(.rel.data)
+ *(.rel.data.*)
+ *(.rel.gnu.linkonce.d*)
+
+.rela.data
+ *(.rela.data)
+ *(.rela.data.*)
+ *(.rela.gnu.linkonce.d*)
+
+.rel.ctors
+ *(.rel.ctors)
+
+.rela.ctors
+ *(.rela.ctors)
+
+.rel.dtors
+ *(.rel.dtors)
+
+.rela.dtors
+ *(.rela.dtors)
+
+.rel.got
+ *(.rel.got)
+
+.rela.got
+ *(.rela.got)
+
+.rel.bss
+ *(.rel.bss)
+
+.rela.bss
+ *(.rela.bss)
+
+.rel.plt
+ *(.rel.plt)
+
+.rela.plt
+ *(.rela.plt)
+
+.text           0x0000000000000000      0x986
+ *(.vectors)
+ .vectors       0x0000000000000000       0x54 C:/Users/LEGION/.mchp_packs/Microchip/ATmega_DFP/3.6.299/gcc/dev/atmega32a/avr5/crtatmega32a.o
+                0x0000000000000000                __vector_default
+                0x0000000000000000                __vectors
+ *(.vectors)
+ *(.progmem.gcc*)
+                0x0000000000000054                . = ALIGN (0x2)
+                0x0000000000000054                __trampolines_start = .
+ *(.trampolines)
+ .trampolines   0x0000000000000054        0x0 linker stubs
+ *(.trampolines*)
+                0x0000000000000054                __trampolines_end = .
+ *libprintf_flt.a:*(.progmem.data)
+ *libc.a:*(.progmem.data)
+ *(.progmem*)
+                0x0000000000000054                . = ALIGN (0x2)
+ *(.jumptables)
+ *(.jumptables*)
+ *(.lowtext)
+ *(.lowtext*)
+                0x0000000000000054                __ctors_start = .
+ *(.ctors)
+                0x0000000000000054                __ctors_end = .
+                0x0000000000000054                __dtors_start = .
+ *(.dtors)
+                0x0000000000000054                __dtors_end = .
+ SORT(*)(.ctors)
+ SORT(*)(.dtors)
+ *(.init0)
+ .init0         0x0000000000000054        0x0 C:/Users/LEGION/.mchp_packs/Microchip/ATmega_DFP/3.6.299/gcc/dev/atmega32a/avr5/crtatmega32a.o
+                0x0000000000000054                __init
+ *(.init0)
+ *(.init1)
+ *(.init1)
+ *(.init2)
+ .init2         0x0000000000000054        0xc C:/Users/LEGION/.mchp_packs/Microchip/ATmega_DFP/3.6.299/gcc/dev/atmega32a/avr5/crtatmega32a.o
+ *(.init2)
+ *(.init3)
+ *(.init3)
+ *(.init4)
+ .init4         0x0000000000000060       0x16 c:/users/legion/.mplab/app-finder/apps/avr-gcc/v7.3.0/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_copy_data.o)
+                0x0000000000000060                __do_copy_data
+ .init4         0x0000000000000076       0x10 c:/users/legion/.mplab/app-finder/apps/avr-gcc/v7.3.0/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_clear_bss.o)
+                0x0000000000000076                __do_clear_bss
+ *(.init4)
+ *(.init5)
+ *(.init5)
+ *(.init6)
+ *(.init6)
+ *(.init7)
+ *(.init7)
+ *(.init8)
+ *(.init8)
+ *(.init9)
+ .init9         0x0000000000000086        0x8 C:/Users/LEGION/.mchp_packs/Microchip/ATmega_DFP/3.6.299/gcc/dev/atmega32a/avr5/crtatmega32a.o
+ *(.init9)
+ *(.text)
+ .text          0x000000000000008e        0x4 C:/Users/LEGION/.mchp_packs/Microchip/ATmega_DFP/3.6.299/gcc/dev/atmega32a/avr5/crtatmega32a.o
+                0x000000000000008e                __vector_1
+                0x000000000000008e                __vector_12
+                0x000000000000008e                __bad_interrupt
+                0x000000000000008e                __vector_6
+                0x000000000000008e                __vector_3
+                0x000000000000008e                __vector_11
+                0x000000000000008e                __vector_13
+                0x000000000000008e                __vector_17
+                0x000000000000008e                __vector_19
+                0x000000000000008e                __vector_7
+                0x000000000000008e                __vector_5
+                0x000000000000008e                __vector_4
+                0x000000000000008e                __vector_9
+                0x000000000000008e                __vector_2
+                0x000000000000008e                __vector_15
+                0x000000000000008e                __vector_8
+                0x000000000000008e                __vector_14
+                0x000000000000008e                __vector_10
+                0x000000000000008e                __vector_16
+                0x000000000000008e                __vector_18
+                0x000000000000008e                __vector_20
+                0x0000000000000092                . = ALIGN (0x2)
+ *(.text.*)
+ .text.LCD_Command
+                0x0000000000000092       0x42 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/LCD/LCD.c.o
+                0x0000000000000092                LCD_Command
+ .text.LCD_Char
+                0x00000000000000d4       0x42 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/LCD/LCD.c.o
+                0x00000000000000d4                LCD_Char
+ .text.LCD_Init
+                0x0000000000000116       0x3c CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/LCD/LCD.c.o
+                0x0000000000000116                LCD_Init
+ .text.LCD_String
+                0x0000000000000152       0x1e CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/LCD/LCD.c.o
+                0x0000000000000152                LCD_String
+ .text.LCD_String_xy
+                0x0000000000000170       0x3a CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/LCD/LCD.c.o
+                0x0000000000000170                LCD_String_xy
+ .text.LCD_Clear
+                0x00000000000001aa       0x1a CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/LCD/LCD.c.o
+                0x00000000000001aa                LCD_Clear
+ .text.Forward  0x00000000000001c4       0x22 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/Motors/Motors.c.o
+                0x00000000000001c4                Forward
+ .text.Turn_Right
+                0x00000000000001e6       0x22 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/Motors/Motors.c.o
+                0x00000000000001e6                Turn_Right
+ .text.Turn_Left
+                0x0000000000000208       0x22 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/Motors/Motors.c.o
+                0x0000000000000208                Turn_Left
+ .text.Stop     0x000000000000022a       0x22 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/Motors/Motors.c.o
+                0x000000000000022a                Stop
+ .text.Motors_Set_Speed
+                0x000000000000024c       0x16 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/Motors/Motors.c.o
+                0x000000000000024c                Motors_Set_Speed
+ .text.Motors_Init
+                0x0000000000000262       0x76 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/Motors/Motors.c.o
+                0x0000000000000262                Motors_Init
+ .text.Turn_Servo
+                0x00000000000002d8       0x2e CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/SERVO/SERVO.c.o
+                0x00000000000002d8                Turn_Servo
+ .text.Servo_init
+                0x0000000000000306       0x1c CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/SERVO/SERVO.c.o
+                0x0000000000000306                Servo_init
+ .text.ULTRASONIC_Init
+                0x0000000000000322       0x22 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/ULTRASONIC/ULTRASONIC.c.o
+                0x0000000000000322                ULTRASONIC_Init
+ .text.ULTRASONIC_Reading
+                0x0000000000000344       0xb4 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/ULTRASONIC/ULTRASONIC.c.o
+                0x0000000000000344                ULTRASONIC_Reading
+ .text.DIO_Pin_init
+                0x00000000000003f8      0x106 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/DIO/DIO.C.o
+                0x00000000000003f8                DIO_Pin_init
+ .text.DIO_Pin_set
+                0x00000000000004fe       0x72 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/DIO/DIO.C.o
+                0x00000000000004fe                DIO_Pin_set
+ .text.DIO_Pin_clear
+                0x0000000000000570       0x8a CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/DIO/DIO.C.o
+                0x0000000000000570                DIO_Pin_clear
+ .text.DIO_Pin_read
+                0x00000000000005fa       0x64 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/DIO/DIO.C.o
+                0x00000000000005fa                DIO_Pin_read
+ .text.TIMER0_Init
+                0x000000000000065e       0x22 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/TIMER/TIMER0/TIMER0.c.o
+                0x000000000000065e                TIMER0_Init
+ .text.TIMER0_Duty_Cycle
+                0x0000000000000680       0x30 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/TIMER/TIMER0/TIMER0.c.o
+                0x0000000000000680                TIMER0_Duty_Cycle
+ .text.TIMER1A_Init
+                0x00000000000006b0       0x44 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/TIMER/TIMER1/TIMER1.c.o
+                0x00000000000006b0                TIMER1A_Init
+ .text.TIMER1_Set_Top
+                0x00000000000006f4        0x6 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/TIMER/TIMER1/TIMER1.c.o
+                0x00000000000006f4                TIMER1_Set_Top
+ .text.TIMER2_Init
+                0x00000000000006fa       0x22 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/TIMER/TIMER2/TIMER2.c.o
+                0x00000000000006fa                TIMER2_Init
+ .text.TIMER2_Duty_Cycle
+                0x000000000000071c       0x30 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/TIMER/TIMER2/TIMER2.c.o
+                0x000000000000071c                TIMER2_Duty_Cycle
+ .text.main     0x000000000000074c      0x1d4 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/main.c.o
+                0x000000000000074c                main
+ .text.libgcc.div
+                0x0000000000000920       0x44 c:/users/legion/.mplab/app-finder/apps/avr-gcc/v7.3.0/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_udivmodsi4.o)
+                0x0000000000000920                __udivmodsi4
+ .text.libgcc.mul
+                0x0000000000000964       0x1e c:/users/legion/.mplab/app-finder/apps/avr-gcc/v7.3.0/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_umulhisi3.o)
+                0x0000000000000964                __umulhisi3
+                0x0000000000000982                . = ALIGN (0x2)
+ *(.fini9)
+ .fini9         0x0000000000000982        0x0 c:/users/legion/.mplab/app-finder/apps/avr-gcc/v7.3.0/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_exit.o)
+                0x0000000000000982                _exit
+                0x0000000000000982                exit
+ *(.fini9)
+ *(.fini8)
+ *(.fini8)
+ *(.fini7)
+ *(.fini7)
+ *(.fini6)
+ *(.fini6)
+ *(.fini5)
+ *(.fini5)
+ *(.fini4)
+ *(.fini4)
+ *(.fini3)
+ *(.fini3)
+ *(.fini2)
+ *(.fini2)
+ *(.fini1)
+ *(.fini1)
+ *(.fini0)
+ .fini0         0x0000000000000982        0x4 c:/users/legion/.mplab/app-finder/apps/avr-gcc/v7.3.0/avr8-gnu-toolchain-win32_x86_64/bin/../lib/gcc/avr/7.3.0/avr5\libgcc.a(_exit.o)
+ *(.fini0)
+                0x0000000000000986                _etext = .
+
+.data           0x0000000000800060       0x26 load address 0x0000000000000986
+                0x0000000000800060                PROVIDE (__data_start, .)
+ *(.data)
+ *(.data*)
+ *(.gnu.linkonce.d*)
+ *(.rodata)
+ *(.rodata*)
+ .rodata.main.str1.1
+                0x0000000000800060       0x25 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/main.c.o
+ *(.gnu.linkonce.r*)
+                0x0000000000800086                . = ALIGN (0x2)
+ *fill*         0x0000000000800085        0x1 
+                0x0000000000800086                _edata = .
+                0x0000000000800086                PROVIDE (__data_end, .)
+
+.bss            0x0000000000800086        0x6
+                0x0000000000800086                PROVIDE (__bss_start, .)
+ *(.bss)
+ *(.bss*)
+ .bss.m_IN4     0x0000000000800086        0x1 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/Motors/Motors.c.o
+ .bss.m_IN3     0x0000000000800087        0x1 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/Motors/Motors.c.o
+ .bss.m_IN2     0x0000000000800088        0x1 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/Motors/Motors.c.o
+ .bss.m_IN1     0x0000000000800089        0x1 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/Motors/Motors.c.o
+ .bss.us_trig   0x000000000080008a        0x1 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/ULTRASONIC/ULTRASONIC.c.o
+ .bss.us_echo   0x000000000080008b        0x1 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/ULTRASONIC/ULTRASONIC.c.o
+ *(COMMON)
+                0x000000000080008c                PROVIDE (__bss_end, .)
+                0x0000000000000986                __data_load_start = LOADADDR (.data)
+                0x00000000000009ac                __data_load_end = (__data_load_start + SIZEOF (.data))
+
+.noinit         0x000000000080008c        0x0
+                [!provide]                        PROVIDE (__noinit_start, .)
+ *(.noinit*)
+                [!provide]                        PROVIDE (__noinit_end, .)
+                0x000000000080008c                _end = .
+                [!provide]                        PROVIDE (__heap_start, .)
+
+.eeprom         0x0000000000810000        0x0
+ *(.eeprom*)
+                0x0000000000810000                __eeprom_end = .
+
+.fuse
+ *(.fuse)
+ *(.lfuse)
+ *(.hfuse)
+ *(.efuse)
+
+.lock
+ *(.lock*)
+
+.signature
+ *(.signature*)
+
+.user_signatures
+ *(.user_signatures*)
+
+.stab
+ *(.stab)
+
+.stabstr
+ *(.stabstr)
+
+.stab.excl
+ *(.stab.excl)
+
+.stab.exclstr
+ *(.stab.exclstr)
+
+.stab.index
+ *(.stab.index)
+
+.stab.indexstr
+ *(.stab.indexstr)
+
+.comment        0x0000000000000000       0x30
+ *(.comment)
+ .comment       0x0000000000000000       0x30 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/LCD/LCD.c.o
+                                         0x31 (size before relaxing)
+ .comment       0x0000000000000030       0x31 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/Motors/Motors.c.o
+ .comment       0x0000000000000030       0x31 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/SERVO/SERVO.c.o
+ .comment       0x0000000000000030       0x31 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/ULTRASONIC/ULTRASONIC.c.o
+ .comment       0x0000000000000030       0x31 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/DIO/DIO.C.o
+ .comment       0x0000000000000030       0x31 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/TIMER/TIMER0/TIMER0.c.o
+ .comment       0x0000000000000030       0x31 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/TIMER/TIMER1/TIMER1.c.o
+ .comment       0x0000000000000030       0x31 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/TIMER/TIMER2/TIMER2.c.o
+ .comment       0x0000000000000030       0x31 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/main.c.o
+
+.note.gnu.avr.deviceinfo
+                0x0000000000000000       0x3c
+ .note.gnu.avr.deviceinfo
+                0x0000000000000000       0x3c C:/Users/LEGION/.mchp_packs/Microchip/ATmega_DFP/3.6.299/gcc/dev/atmega32a/avr5/crtatmega32a.o
+
+.note.gnu.build-id
+ *(.note.gnu.build-id)
+
+.debug
+ *(.debug)
+
+.line
+ *(.line)
+
+.debug_srcinfo
+ *(.debug_srcinfo)
+
+.debug_sfnames
+ *(.debug_sfnames)
+
+.debug_aranges  0x0000000000000000      0x228
+ *(.debug_aranges)
+ .debug_aranges
+                0x0000000000000000       0x60 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/LCD/LCD.c.o
+ .debug_aranges
+                0x0000000000000060       0x50 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/Motors/Motors.c.o
+ .debug_aranges
+                0x00000000000000b0       0x28 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/SERVO/SERVO.c.o
+ .debug_aranges
+                0x00000000000000d8       0x28 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/ULTRASONIC/ULTRASONIC.c.o
+ .debug_aranges
+                0x0000000000000100       0x48 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/DIO/DIO.C.o
+ .debug_aranges
+                0x0000000000000148       0x40 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/TIMER/TIMER0/TIMER0.c.o
+ .debug_aranges
+                0x0000000000000188       0x40 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/TIMER/TIMER1/TIMER1.c.o
+ .debug_aranges
+                0x00000000000001c8       0x40 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/TIMER/TIMER2/TIMER2.c.o
+ .debug_aranges
+                0x0000000000000208       0x20 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/main.c.o
+
+.debug_pubnames
+ *(.debug_pubnames)
+
+.debug_info     0x0000000000000000     0x2e60
+ *(.debug_info .gnu.linkonce.wi.*)
+ .debug_info    0x0000000000000000      0x4e6 C:/Users/LEGION/.mchp_packs/Microchip/ATmega_DFP/3.6.299/gcc/dev/atmega32a/avr5/crtatmega32a.o
+ .debug_info    0x00000000000004e6      0x715 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/LCD/LCD.c.o
+ .debug_info    0x0000000000000bfb      0x638 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/Motors/Motors.c.o
+ .debug_info    0x0000000000001233      0x231 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/SERVO/SERVO.c.o
+ .debug_info    0x0000000000001464      0x38d CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/ULTRASONIC/ULTRASONIC.c.o
+ .debug_info    0x00000000000017f1      0x352 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/DIO/DIO.C.o
+ .debug_info    0x0000000000001b43      0x34c CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/TIMER/TIMER0/TIMER0.c.o
+ .debug_info    0x0000000000001e8f      0x42a CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/TIMER/TIMER1/TIMER1.c.o
+ .debug_info    0x00000000000022b9      0x34c CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/TIMER/TIMER2/TIMER2.c.o
+ .debug_info    0x0000000000002605      0x85b CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/main.c.o
+
+.debug_abbrev   0x0000000000000000      0xe93
+ *(.debug_abbrev)
+ .debug_abbrev  0x0000000000000000      0x4a3 C:/Users/LEGION/.mchp_packs/Microchip/ATmega_DFP/3.6.299/gcc/dev/atmega32a/avr5/crtatmega32a.o
+ .debug_abbrev  0x00000000000004a3      0x1c9 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/LCD/LCD.c.o
+ .debug_abbrev  0x000000000000066c       0xf5 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/Motors/Motors.c.o
+ .debug_abbrev  0x0000000000000761       0xbf CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/SERVO/SERVO.c.o
+ .debug_abbrev  0x0000000000000820      0x16a CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/ULTRASONIC/ULTRASONIC.c.o
+ .debug_abbrev  0x000000000000098a       0xdd CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/DIO/DIO.C.o
+ .debug_abbrev  0x0000000000000a67       0xce CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/TIMER/TIMER0/TIMER0.c.o
+ .debug_abbrev  0x0000000000000b35       0xdd CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/TIMER/TIMER1/TIMER1.c.o
+ .debug_abbrev  0x0000000000000c12       0xce CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/TIMER/TIMER2/TIMER2.c.o
+ .debug_abbrev  0x0000000000000ce0      0x1b3 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/main.c.o
+
+.debug_line     0x0000000000000000     0x1a7c
+ *(.debug_line .debug_line.* .debug_line_end)
+ .debug_line    0x0000000000000000      0x116 C:/Users/LEGION/.mchp_packs/Microchip/ATmega_DFP/3.6.299/gcc/dev/atmega32a/avr5/crtatmega32a.o
+ .debug_line    0x0000000000000116      0x424 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/LCD/LCD.c.o
+ .debug_line    0x000000000000053a      0x351 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/Motors/Motors.c.o
+ .debug_line    0x000000000000088b      0x187 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/SERVO/SERVO.c.o
+ .debug_line    0x0000000000000a12      0x25d CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/ULTRASONIC/ULTRASONIC.c.o
+ .debug_line    0x0000000000000c6f      0x32f CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/DIO/DIO.C.o
+ .debug_line    0x0000000000000f9e      0x1dc CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/TIMER/TIMER0/TIMER0.c.o
+ .debug_line    0x000000000000117a      0x213 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/TIMER/TIMER1/TIMER1.c.o
+ .debug_line    0x000000000000138d      0x1da CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/TIMER/TIMER2/TIMER2.c.o
+ .debug_line    0x0000000000001567      0x515 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/main.c.o
+
+.debug_frame    0x0000000000000000      0x3ec
+ *(.debug_frame)
+ .debug_frame   0x0000000000000000       0xc8 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/LCD/LCD.c.o
+ .debug_frame   0x00000000000000c8       0xa4 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/Motors/Motors.c.o
+ .debug_frame   0x000000000000016c       0x34 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/SERVO/SERVO.c.o
+ .debug_frame   0x00000000000001a0       0x48 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/ULTRASONIC/ULTRASONIC.c.o
+ .debug_frame   0x00000000000001e8       0x74 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/DIO/DIO.C.o
+ .debug_frame   0x000000000000025c       0x74 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/TIMER/TIMER0/TIMER0.c.o
+ .debug_frame   0x00000000000002d0       0x84 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/TIMER/TIMER1/TIMER1.c.o
+ .debug_frame   0x0000000000000354       0x74 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/TIMER/TIMER2/TIMER2.c.o
+ .debug_frame   0x00000000000003c8       0x24 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/main.c.o
+
+.debug_str      0x0000000000000000     0x12b8
+ *(.debug_str)
+ .debug_str     0x0000000000000000      0x196 C:/Users/LEGION/.mchp_packs/Microchip/ATmega_DFP/3.6.299/gcc/dev/atmega32a/avr5/crtatmega32a.o
+ .debug_str     0x0000000000000196      0x26b CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/LCD/LCD.c.o
+                                        0x2a9 (size before relaxing)
+ .debug_str     0x0000000000000401      0x60f CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/Motors/Motors.c.o
+                                        0x781 (size before relaxing)
+ .debug_str     0x0000000000000a10      0x2d8 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/SERVO/SERVO.c.o
+                                        0x456 (size before relaxing)
+ .debug_str     0x0000000000000ce8       0xc2 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/ULTRASONIC/ULTRASONIC.c.o
+                                        0x3cc (size before relaxing)
+ .debug_str     0x0000000000000daa       0x8d CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/DIO/DIO.C.o
+                                        0x36e (size before relaxing)
+ .debug_str     0x0000000000000e37       0xce CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/TIMER/TIMER0/TIMER0.c.o
+                                        0x58e (size before relaxing)
+ .debug_str     0x0000000000000f05      0x245 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/TIMER/TIMER1/TIMER1.c.o
+                                        0x761 (size before relaxing)
+ .debug_str     0x000000000000114a       0xb0 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/TIMER/TIMER2/TIMER2.c.o
+                                        0x58b (size before relaxing)
+ .debug_str     0x00000000000011fa       0xbe CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/main.c.o
+                                        0x424 (size before relaxing)
+
+.debug_loc      0x0000000000000000     0x189c
+ *(.debug_loc)
+ .debug_loc     0x0000000000000000      0x6dd CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/LCD/LCD.c.o
+ .debug_loc     0x00000000000006dd      0x15e CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/Motors/Motors.c.o
+ .debug_loc     0x000000000000083b       0x18 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/SERVO/SERVO.c.o
+ .debug_loc     0x0000000000000853      0x1cc CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/ULTRASONIC/ULTRASONIC.c.o
+ .debug_loc     0x0000000000000a1f      0x5b9 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/DIO/DIO.C.o
+ .debug_loc     0x0000000000000fd8      0x167 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/TIMER/TIMER0/TIMER0.c.o
+ .debug_loc     0x000000000000113f      0x208 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/TIMER/TIMER1/TIMER1.c.o
+ .debug_loc     0x0000000000001347      0x167 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/TIMER/TIMER2/TIMER2.c.o
+ .debug_loc     0x00000000000014ae      0x3ee CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/main.c.o
+
+.debug_macinfo
+ *(.debug_macinfo)
+
+.debug_weaknames
+ *(.debug_weaknames)
+
+.debug_funcnames
+ *(.debug_funcnames)
+
+.debug_typenames
+ *(.debug_typenames)
+
+.debug_varnames
+ *(.debug_varnames)
+
+.debug_pubtypes
+ *(.debug_pubtypes)
+
+.debug_ranges   0x0000000000000000      0x198
+ *(.debug_ranges)
+ .debug_ranges  0x0000000000000000       0x50 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/LCD/LCD.c.o
+ .debug_ranges  0x0000000000000050       0x40 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/Motors/Motors.c.o
+ .debug_ranges  0x0000000000000090       0x18 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/SERVO/SERVO.c.o
+ .debug_ranges  0x00000000000000a8       0x18 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/ULTRASONIC/ULTRASONIC.c.o
+ .debug_ranges  0x00000000000000c0       0x38 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/DIO/DIO.C.o
+ .debug_ranges  0x00000000000000f8       0x30 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/TIMER/TIMER0/TIMER0.c.o
+ .debug_ranges  0x0000000000000128       0x30 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/TIMER/TIMER1/TIMER1.c.o
+ .debug_ranges  0x0000000000000158       0x30 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/TIMER/TIMER2/TIMER2.c.o
+ .debug_ranges  0x0000000000000188       0x10 CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/main.c.o
+
+.debug_macro
+ *(.debug_macro)
+OUTPUT(C:\Users\LEGION\Desktop\all in one\Emb\Project\Autonomous_Car\out\Autonomous_Car\default.elf elf32-avr)
+LOAD linker stubs
