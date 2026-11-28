@@ -141,7 +141,7 @@ The project can be simulated in Proteus 8, but a few settings are required:
 
 ## Authors
 
-- Mohammed — <!-- add full name / GitHub link -->
+- Mohammed Wessam — <!-- add full name / GitHub link -->
 - <!-- add teammates (up to 4 members) -->
 
 ## License
