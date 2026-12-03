@@ -1,4 +1,4 @@
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/_build/Autonomous_Car/default/CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/_build/Autonomous_Car/default/CMakeFiles/Autonomous_Car_default_image_6jFJxbEB.dir
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/_build/Autonomous_Car/default/CMakeFiles/edit_cache.dir
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/_build/Autonomous_Car/default/CMakeFiles/rebuild_cache.dir
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/_build/Autonomous_Car/default/CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/_build/Autonomous_Car/default/CMakeFiles/Autonomous_Car_default_image_jKdng7w1.dir
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/_build/Autonomous_Car/default/CMakeFiles/edit_cache.dir
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/_build/Autonomous_Car/default/CMakeFiles/rebuild_cache.dir

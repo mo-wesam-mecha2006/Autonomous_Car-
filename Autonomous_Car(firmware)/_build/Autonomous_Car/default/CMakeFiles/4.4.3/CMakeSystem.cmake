@@ -3,7 +3,7 @@ set(CMAKE_HOST_SYSTEM_NAME "Windows")
 set(CMAKE_HOST_SYSTEM_VERSION "10.0.26300")
 set(CMAKE_HOST_SYSTEM_PROCESSOR "")
 
-include("C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/cmake/Autonomous_Car/default/.generated/toolchain.cmake")
+include("C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/cmake/Autonomous_Car/default/.generated/toolchain.cmake")
 
 set(CMAKE_SYSTEM "Generic")
 set(CMAKE_SYSTEM_NAME "Generic")

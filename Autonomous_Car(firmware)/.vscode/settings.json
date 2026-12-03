@@ -1,3 +1,4 @@
 {
-    "cmake.sourceDirectory": "C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/cmake/Autonomous_Car/default"
+    "cmake.sourceDirectory": "C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/cmake/Autonomous_Car/default",
+    "mplab.clangd.compileCommandsDir": "${workspaceFolder}/_build/Autonomous_Car/default"
 }

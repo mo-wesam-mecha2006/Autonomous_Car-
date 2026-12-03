@@ -1,40 +1,40 @@
 # ninja log v7
-73	165	8173990435633791	CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/DIO/DIO.C.o	6a701a0ebb013231
-38	104	8174193660432800	CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/main.c.o	254f4e2ce92d4ec1
-104	298	8174193661089386	C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/out/Autonomous_Car/default.elf	9bc12b74def9fd58
-29	105	8168818735348785	CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/DIO/DIO.c.o	b3b99e4e5c730a2f
-45	101	8173990435368952	CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/LED/LED.c.o	f3783d12acd7ae94
-41	147	8173990435318054	CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/LCD/LCD.c.o	661ebf714424a10d
-66	129	8173990435568570	CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/ADC/ADC.c.o	3695e349b84e3e64
-45	123	8170726720753755	CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/TIMER/TIMER.c.o	61df3bbb875022b3
-78	159	8170731669759013	CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/TIMER/TIMER0.c.o	edea0857515f9f77
-82	155	8173990435729129	CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/TIMER/TIMER1/TIMER1.c.o	67939806bf52fe0
-79	147	8173990435703794	CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/TIMER/TIMER0/TIMER0.c.o	c0e4521c7c23787e
-85	165	8173990435769355	CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/TIMER/TIMER2/TIMER2.c.o	8e0cc190f605cb29
-49	110	8173990435398172	CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/Motors/Motors.c.o	f7af01e64183be83
-52	118	8173990435423164	CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/SERVO/SERVO.c.o	7446ef7aa16ccabc
-4	67	8174162213550662	CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/ULTRASONIC/ULTRASONIC.c.o	2bcf7f7346953f5c
-51	6615	8175748024171126	CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/SERVO/SERVO.c.o	7446ef7aa16ccabc
-92	6616	8175748024581110	CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/main.c.o	254f4e2ce92d4ec1
-70	6617	8175748024361128	CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/TIMER/TIMER0/TIMER0.c.o	c0e4521c7c23787e
 65	6617	8175748024311118	CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/DIO/DIO.C.o	6a701a0ebb013231
-38	6618	8175748024031117	CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/LED/LED.c.o	f3783d12acd7ae94
-56	6618	8175748024221116	CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/ULTRASONIC/ULTRASONIC.c.o	2bcf7f7346953f5c
-74	6618	8175748024401119	CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/TIMER/TIMER1/TIMER1.c.o	67939806bf52fe0
-61	6619	8175748024261115	CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/ADC/ADC.c.o	3695e349b84e3e64
-33	6619	8175748023991111	CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/LCD/LCD.c.o	661ebf714424a10d
-83	6620	8175748024491124	CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/TIMER/TIMER2/TIMER2.c.o	8e0cc190f605cb29
-5	88	8175751559556410	CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/Motors/Motors.c.o	f7af01e64183be83
-89	1046	8175751560396403	C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/out/Autonomous_Car/default.elf	9bc12b74def9fd58
-4	72	8175761103215700	CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/ULTRASONIC/ULTRASONIC.c.o	2bcf7f7346953f5c
-73	271	8175761103905701	C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/out/Autonomous_Car/default.elf	9bc12b74def9fd58
-45	112	8175764582706321	CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/main.c.o	254f4e2ce92d4ec1
-113	325	8175764583377780	C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/out/Autonomous_Car/default.elf	9bc12b74def9fd58
-79	5020	8175777094505500	CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/main.c.o	254f4e2ce92d4ec1
-5022	6839	8175777143866013	C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/out/Autonomous_Car/default.elf	9bc12b74def9fd58
-45	140	8175778060742024	CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/main.c.o	254f4e2ce92d4ec1
-141	423	8175778061699173	C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/out/Autonomous_Car/default.elf	9bc12b74def9fd58
-43	148	8175785805733591	CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/main.c.o	254f4e2ce92d4ec1
-149	518	8175785806794341	C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/out/Autonomous_Car/default.elf	9bc12b74def9fd58
 40	133	8175785973777782	CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/main.c.o	254f4e2ce92d4ec1
 134	476	8175785974719538	C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/out/Autonomous_Car/default.elf	9bc12b74def9fd58
+29	105	8168818735348785	CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/DIO/DIO.c.o	b3b99e4e5c730a2f
+38	6618	8175748024031117	CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/LED/LED.c.o	f3783d12acd7ae94
+33	6619	8175748023991111	CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/LCD/LCD.c.o	661ebf714424a10d
+61	6619	8175748024261115	CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/ADC/ADC.c.o	3695e349b84e3e64
+45	123	8170726720753755	CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/TIMER/TIMER.c.o	61df3bbb875022b3
+78	159	8170731669759013	CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/TIMER/TIMER0.c.o	edea0857515f9f77
+74	6618	8175748024401119	CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/TIMER/TIMER1/TIMER1.c.o	67939806bf52fe0
+70	6617	8175748024361128	CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/TIMER/TIMER0/TIMER0.c.o	c0e4521c7c23787e
+83	6620	8175748024491124	CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/MCAL/TIMER/TIMER2/TIMER2.c.o	8e0cc190f605cb29
+5	88	8175751559556410	CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/Motors/Motors.c.o	f7af01e64183be83
+51	6615	8175748024171126	CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/SERVO/SERVO.c.o	7446ef7aa16ccabc
+4	72	8175761103215700	CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car/HAL/ULTRASONIC/ULTRASONIC.c.o	2bcf7f7346953f5c
+38	148	8180081321797028	CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/25a70178ae7083bb1d6d657c4313c9ac/Project/Autonomous_Car(firmware)/HAL/LED/LED.c.o	d6baf53b169f6745
+55	211	8180081321982983	CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/25a70178ae7083bb1d6d657c4313c9ac/Project/Autonomous_Car(firmware)/MCAL/ADC/ADC.c.o	1f456e9c12358af3
+77	211	8180081322201638	CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/86b1fba3c997093b9521a776854a0c2d/MCAL/TIMER/TIMER2/TIMER2.c.o	d5e011e8ea7b04a7
+66	212	8180081322084178	CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/86b1fba3c997093b9521a776854a0c2d/MCAL/TIMER/TIMER0/TIMER0.c.o	dccda292487067df
+46	213	8180081321860861	CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/0c86146ebb2abf7edfa1967f1e761f97/Autonomous_Car(firmware)/HAL/SERVO/SERVO.c.o	470e236856573539
+42	213	8180081321830717	CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/0c86146ebb2abf7edfa1967f1e761f97/Autonomous_Car(firmware)/HAL/Motors/Motors.c.o	dbf3641d06f7331
+61	217	8180081322035212	CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/25a70178ae7083bb1d6d657c4313c9ac/Project/Autonomous_Car(firmware)/MCAL/DIO/DIO.C.o	958a8ce19ce7baab
+71	217	8180081322123993	CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/86b1fba3c997093b9521a776854a0c2d/MCAL/TIMER/TIMER1/TIMER1.c.o	4eb7925d33463853
+51	235	8180081321938795	CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/86b1fba3c997093b9521a776854a0c2d/HAL/ULTRASONIC/ULTRASONIC.c.o	9f947aa912852eef
+33	245	8180081321742842	CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/25a70178ae7083bb1d6d657c4313c9ac/Project/Autonomous_Car(firmware)/HAL/LCD/LCD.c.o	8522143be22de308
+84	245	8180081322274791	CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car(firmware)/main.c.o	d123bba6cc99d85f
+245	563	8180081323880891	C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/out/Autonomous_Car/default.elf	322046721e16145f
+30	89	8180081551276191	CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/25a70178ae7083bb1d6d657c4313c9ac/Project/Autonomous_Car(firmware)/HAL/LED/LED.c.o	d6baf53b169f6745
+36	105	8180081551336185	CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/0c86146ebb2abf7edfa1967f1e761f97/Autonomous_Car(firmware)/HAL/SERVO/SERVO.c.o	470e236856573539
+33	105	8180081551306175	CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/0c86146ebb2abf7edfa1967f1e761f97/Autonomous_Car(firmware)/HAL/Motors/Motors.c.o	dbf3641d06f7331
+40	109	8180081551376207	CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/86b1fba3c997093b9521a776854a0c2d/HAL/ULTRASONIC/ULTRASONIC.c.o	9f947aa912852eef
+44	113	8180081551416195	CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/25a70178ae7083bb1d6d657c4313c9ac/Project/Autonomous_Car(firmware)/MCAL/ADC/ADC.c.o	1f456e9c12358af3
+26	122	8180081551236188	CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/25a70178ae7083bb1d6d657c4313c9ac/Project/Autonomous_Car(firmware)/HAL/LCD/LCD.c.o	8522143be22de308
+55	130	8180081551526194	CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/86b1fba3c997093b9521a776854a0c2d/MCAL/TIMER/TIMER0/TIMER0.c.o	dccda292487067df
+59	138	8180081551566197	CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/86b1fba3c997093b9521a776854a0c2d/MCAL/TIMER/TIMER1/TIMER1.c.o	4eb7925d33463853
+66	145	8180081551646196	CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/86b1fba3c997093b9521a776854a0c2d/MCAL/TIMER/TIMER2/TIMER2.c.o	d5e011e8ea7b04a7
+49	145	8180081551466198	CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/25a70178ae7083bb1d6d657c4313c9ac/Project/Autonomous_Car(firmware)/MCAL/DIO/DIO.C.o	958a8ce19ce7baab
+71	155	8180081551686208	CMakeFiles/Autonomous_Car_default_default_AVR_GCC_compile.dir/C_/Users/LEGION/Desktop/all_in_one/Emb/Project/Autonomous_Car(firmware)/main.c.o	d123bba6cc99d85f
+155	327	8180081552526198	C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/out/Autonomous_Car/default.elf	322046721e16145f

@@ -11,11 +11,11 @@ Idx Name          Size      VMA       LMA       File off  Algn  Flags
   5 .debug_aranges 00000228  00000000  00000000  00000aac  2**0  CONTENTS, READONLY, DEBUGGING
   6 .debug_info   00002e60  00000000  00000000  00000cd4  2**0  CONTENTS, READONLY, DEBUGGING
   7 .debug_abbrev 00000e93  00000000  00000000  00003b34  2**0  CONTENTS, READONLY, DEBUGGING
-  8 .debug_line   00001a7c  00000000  00000000  000049c7  2**0  CONTENTS, READONLY, DEBUGGING
-  9 .debug_frame  000003ec  00000000  00000000  00006444  2**2  CONTENTS, READONLY, DEBUGGING
- 10 .debug_str    000012b8  00000000  00000000  00006830  2**0  CONTENTS, READONLY, DEBUGGING
- 11 .debug_loc    0000189c  00000000  00000000  00007ae8  2**0  CONTENTS, READONLY, DEBUGGING
- 12 .debug_ranges 00000198  00000000  00000000  00009384  2**0  CONTENTS, READONLY, DEBUGGING
+  8 .debug_line   00001b58  00000000  00000000  000049c7  2**0  CONTENTS, READONLY, DEBUGGING
+  9 .debug_frame  000003ec  00000000  00000000  00006520  2**2  CONTENTS, READONLY, DEBUGGING
+ 10 .debug_str    0000131c  00000000  00000000  0000690c  2**0  CONTENTS, READONLY, DEBUGGING
+ 11 .debug_loc    0000189c  00000000  00000000  00007c28  2**0  CONTENTS, READONLY, DEBUGGING
+ 12 .debug_ranges 00000198  00000000  00000000  000094c4  2**0  CONTENTS, READONLY, DEBUGGING
 
 Disassembly of section .text:
 
@@ -120,7 +120,7 @@ __vector_1():
 
 00000092 <LCD_Command>:
 LCD_Command():
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/LCD/LCD.c:7
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/LCD/LCD.c:7
 #include <util/delay.h>
 #include "LCD.h"
 
@@ -133,10 +133,10 @@ void LCD_Command( unsigned char cmnd )
   98:	20 7f       	andi	r18, 0xF0	; 240
   9a:	92 2b       	or	r25, r18
   9c:	95 bb       	out	0x15, r25	; 21
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/LCD/LCD.c:8
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/LCD/LCD.c:8
     LCD_Port &= ~ (1<<RS);        /* RS=0, command reg. */
   9e:	aa 98       	cbi	0x15, 2	; 21
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/LCD/LCD.c:9
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/LCD/LCD.c:9
     LCD_Port |= (1<<EN);          /* Enable pulse */
   a0:	a8 9a       	sbi	0x15, 0	; 21
 _delay_us():
@@ -149,7 +149,7 @@ c:\users\legion\.mplab\app-finder\apps\avr-gcc\v7.3.0\avr8-gnu-toolchain-win32_x
 	__builtin_avr_delay_cycles(__ticks_dc);
   a2:	00 00       	nop
 LCD_Command():
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/LCD/LCD.c:11
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/LCD/LCD.c:11
     _delay_us(1);
     LCD_Port &= ~ (1<<EN);
   a4:	a8 98       	cbi	0x15, 0	; 21
@@ -160,7 +160,7 @@ c:\users\legion\.mplab\app-finder\apps\avr-gcc\v7.3.0\avr8-gnu-toolchain-win32_x
   aa:	f1 f7       	brne	.-4      	; 0xa8 <LCD_Command+0x16>
   ac:	00 c0       	rjmp	.+0      	; 0xae <LCD_Command+0x1c>
 LCD_Command():
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/LCD/LCD.c:15
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/LCD/LCD.c:15
 
     _delay_us(200);
 
@@ -174,14 +174,14 @@ C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/LCD/LCD.c:15
   ba:	89 2f       	mov	r24, r25
   bc:	82 2b       	or	r24, r18
   be:	85 bb       	out	0x15, r24	; 21
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/LCD/LCD.c:16
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/LCD/LCD.c:16
     LCD_Port |= (1<<EN);
   c0:	a8 9a       	sbi	0x15, 0	; 21
 _delay_us():
 c:\users\legion\.mplab\app-finder\apps\avr-gcc\v7.3.0\avr8-gnu-toolchain-win32_x86_64\avr\include\util/delay.h:276
   c2:	00 00       	nop
 LCD_Command():
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/LCD/LCD.c:18
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/LCD/LCD.c:18
     _delay_us(1);
     LCD_Port &= ~ (1<<EN);
   c4:	a8 98       	cbi	0x15, 0	; 21
@@ -200,14 +200,14 @@ c:\users\legion\.mplab\app-finder\apps\avr-gcc\v7.3.0\avr8-gnu-toolchain-win32_x
   ce:	00 c0       	rjmp	.+0      	; 0xd0 <LCD_Command+0x3e>
   d0:	00 00       	nop
 LCD_Command():
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/LCD/LCD.c:20
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/LCD/LCD.c:20
     _delay_ms(2);
 }
   d2:	08 95       	ret
 
 000000d4 <LCD_Char>:
 LCD_Char():
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/LCD/LCD.c:25
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/LCD/LCD.c:25
 
 
 void LCD_Char( unsigned char data )
@@ -219,10 +219,10 @@ void LCD_Char( unsigned char data )
   da:	20 7f       	andi	r18, 0xF0	; 240
   dc:	92 2b       	or	r25, r18
   de:	95 bb       	out	0x15, r25	; 21
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/LCD/LCD.c:26
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/LCD/LCD.c:26
     LCD_Port |= (1<<RS);        /* RS=1, data reg. */    
   e0:	aa 9a       	sbi	0x15, 2	; 21
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/LCD/LCD.c:28
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/LCD/LCD.c:28
     
     LCD_Port|= (1<<EN);
   e2:	a8 9a       	sbi	0x15, 0	; 21
@@ -236,7 +236,7 @@ c:\users\legion\.mplab\app-finder\apps\avr-gcc\v7.3.0\avr8-gnu-toolchain-win32_x
 	__builtin_avr_delay_cycles(__ticks_dc);
   e4:	00 00       	nop
 LCD_Char():
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/LCD/LCD.c:30
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/LCD/LCD.c:30
     _delay_us(1);
     LCD_Port &= ~ (1<<EN);
   e6:	a8 98       	cbi	0x15, 0	; 21
@@ -247,7 +247,7 @@ c:\users\legion\.mplab\app-finder\apps\avr-gcc\v7.3.0\avr8-gnu-toolchain-win32_x
   ec:	f1 f7       	brne	.-4      	; 0xea <LCD_Char+0x16>
   ee:	00 c0       	rjmp	.+0      	; 0xf0 <LCD_Char+0x1c>
 LCD_Char():
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/LCD/LCD.c:34
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/LCD/LCD.c:34
 
     _delay_us(200);
 
@@ -261,14 +261,14 @@ C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/LCD/LCD.c:34
   fc:	89 2f       	mov	r24, r25
   fe:	82 2b       	or	r24, r18
  100:	85 bb       	out	0x15, r24	; 21
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/LCD/LCD.c:35
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/LCD/LCD.c:35
     LCD_Port |= (1<<EN);
  102:	a8 9a       	sbi	0x15, 0	; 21
 _delay_us():
 c:\users\legion\.mplab\app-finder\apps\avr-gcc\v7.3.0\avr8-gnu-toolchain-win32_x86_64\avr\include\util/delay.h:276
  104:	00 00       	nop
 LCD_Char():
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/LCD/LCD.c:37
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/LCD/LCD.c:37
     _delay_us(1);
     LCD_Port &= ~ (1<<EN);
  106:	a8 98       	cbi	0x15, 0	; 21
@@ -287,14 +287,14 @@ c:\users\legion\.mplab\app-finder\apps\avr-gcc\v7.3.0\avr8-gnu-toolchain-win32_x
  110:	00 c0       	rjmp	.+0      	; 0x112 <LCD_Char+0x3e>
  112:	00 00       	nop
 LCD_Char():
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/LCD/LCD.c:39
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/LCD/LCD.c:39
     _delay_ms(2);
 }
  114:	08 95       	ret
 
 00000116 <LCD_Init>:
 LCD_Init():
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/LCD/LCD.c:43
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/LCD/LCD.c:43
 
 void LCD_Init (void)            /* LCD Initialize function */
 {
@@ -310,25 +310,25 @@ c:\users\legion\.mplab\app-finder\apps\avr-gcc\v7.3.0\avr8-gnu-toolchain-win32_x
  122:	00 c0       	rjmp	.+0      	; 0x124 <LCD_Init+0xe>
  124:	00 00       	nop
 LCD_Init():
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/LCD/LCD.c:46
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/LCD/LCD.c:46
     _delay_ms(20);              /* LCD Power ON delay always >15ms */
     
     LCD_Command(0x02);        /* send for 4 bit initialization of LCD  */
  126:	82 e0       	ldi	r24, 0x02	; 2
  128:	0e 94 49 00 	call	0x92	; 0x92 <LCD_Command>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/LCD/LCD.c:47
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/LCD/LCD.c:47
     LCD_Command(0x28);        /* 2 line, 5*7 matrix in 4-bit mode */
  12c:	88 e2       	ldi	r24, 0x28	; 40
  12e:	0e 94 49 00 	call	0x92	; 0x92 <LCD_Command>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/LCD/LCD.c:48
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/LCD/LCD.c:48
     LCD_Command(0x0c);        /* Display on cursor off*/
  132:	8c e0       	ldi	r24, 0x0C	; 12
  134:	0e 94 49 00 	call	0x92	; 0x92 <LCD_Command>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/LCD/LCD.c:49
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/LCD/LCD.c:49
     LCD_Command(0x06);        /* Increment cursor (shift cursor to right)*/
  138:	86 e0       	ldi	r24, 0x06	; 6
  13a:	0e 94 49 00 	call	0x92	; 0x92 <LCD_Command>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/LCD/LCD.c:50
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/LCD/LCD.c:50
     LCD_Command(0x01);        /* Clear display screen*/
  13e:	81 e0       	ldi	r24, 0x01	; 1
  140:	0e 94 49 00 	call	0x92	; 0x92 <LCD_Command>
@@ -341,14 +341,14 @@ c:\users\legion\.mplab\app-finder\apps\avr-gcc\v7.3.0\avr8-gnu-toolchain-win32_x
  14c:	00 c0       	rjmp	.+0      	; 0x14e <LCD_Init+0x38>
  14e:	00 00       	nop
 LCD_Init():
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/LCD/LCD.c:52
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/LCD/LCD.c:52
     _delay_ms(2); 
 }
  150:	08 95       	ret
 
 00000152 <LCD_String>:
 LCD_String():
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/LCD/LCD.c:57
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/LCD/LCD.c:57
 
 
 
@@ -357,18 +357,18 @@ void LCD_String (char *str)        /* Send string to LCD function */
  152:	cf 93       	push	r28
  154:	df 93       	push	r29
  156:	ec 01       	movw	r28, r24
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/LCD/LCD.c:59
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/LCD/LCD.c:59
     int i;
     for(i=0;str[i]!=0;i++)        /* Send each char of string till the NULL */
  158:	88 81       	ld	r24, Y
  15a:	88 23       	and	r24, r24
  15c:	31 f0       	breq	.+12     	; 0x16a <LCD_String+0x18>
  15e:	21 96       	adiw	r28, 0x01	; 1
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/LCD/LCD.c:61 (discriminator 3)
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/LCD/LCD.c:61 (discriminator 3)
     {
         LCD_Char (str[i]);
  160:	0e 94 6a 00 	call	0xd4	; 0xd4 <LCD_Char>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/LCD/LCD.c:59 (discriminator 3)
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/LCD/LCD.c:59 (discriminator 3)
 
 
 void LCD_String (char *str)        /* Send string to LCD function */
@@ -378,7 +378,7 @@ void LCD_String (char *str)        /* Send string to LCD function */
  164:	89 91       	ld	r24, Y+
  166:	81 11       	cpse	r24, r1
  168:	fb cf       	rjmp	.-10     	; 0x160 <LCD_String+0xe>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/LCD/LCD.c:63
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/LCD/LCD.c:63
     {
         LCD_Char (str[i]);
     }
@@ -389,33 +389,33 @@ C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/LCD/LCD.c:63
 
 00000170 <LCD_String_xy>:
 LCD_String_xy():
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/LCD/LCD.c:66
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/LCD/LCD.c:66
 
 void LCD_String_xy (char row, char pos, char *str)    /* Send string to LCD with xy position */
 {
  170:	cf 93       	push	r28
  172:	df 93       	push	r29
  174:	ea 01       	movw	r28, r20
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/LCD/LCD.c:67
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/LCD/LCD.c:67
     if (row == 0 && pos<16)
  176:	81 11       	cpse	r24, r1
  178:	0e c0       	rjmp	.+28     	; 0x196 <LCD_String_xy+0x26>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/LCD/LCD.c:67 (discriminator 1)
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/LCD/LCD.c:67 (discriminator 1)
  17a:	60 31       	cpi	r22, 0x10	; 16
  17c:	30 f0       	brcs	.+12     	; 0x18a <LCD_String_xy+0x1a>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/LCD/LCD.c:71
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/LCD/LCD.c:71
     LCD_Command((pos & 0x0F)|0x80);    /* Command of first row and required position<16 */
     else if (row == 1 && pos<16)
     LCD_Command((pos & 0x0F)|0xC0);    /* Command of first row and required position<16 */
     LCD_String(str);        /* Call LCD string function */
  17e:	ce 01       	movw	r24, r28
  180:	0e 94 a9 00 	call	0x152	; 0x152 <LCD_String>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/LCD/LCD.c:72
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/LCD/LCD.c:72
 }
  184:	df 91       	pop	r29
  186:	cf 91       	pop	r28
  188:	08 95       	ret
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/LCD/LCD.c:68
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/LCD/LCD.c:68
 }
 
 void LCD_String_xy (char row, char pos, char *str)    /* Send string to LCD with xy position */
@@ -427,14 +427,14 @@ void LCD_String_xy (char row, char pos, char *str)    /* Send string to LCD with
  18e:	80 68       	ori	r24, 0x80	; 128
  190:	0e 94 49 00 	call	0x92	; 0x92 <LCD_Command>
  194:	f4 cf       	rjmp	.-24     	; 0x17e <LCD_String_xy+0xe>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/LCD/LCD.c:69
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/LCD/LCD.c:69
     else if (row == 1 && pos<16)
  196:	81 30       	cpi	r24, 0x01	; 1
  198:	91 f7       	brne	.-28     	; 0x17e <LCD_String_xy+0xe>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/LCD/LCD.c:69 (discriminator 1)
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/LCD/LCD.c:69 (discriminator 1)
  19a:	60 31       	cpi	r22, 0x10	; 16
  19c:	80 f7       	brcc	.-32     	; 0x17e <LCD_String_xy+0xe>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/LCD/LCD.c:70
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/LCD/LCD.c:70
     LCD_Command((pos & 0x0F)|0xC0);    /* Command of first row and required position<16 */
  19e:	86 2f       	mov	r24, r22
  1a0:	8f 70       	andi	r24, 0x0F	; 15
@@ -444,7 +444,7 @@ C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/LCD/LCD.c:70
 
 000001aa <LCD_Clear>:
 LCD_Clear():
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/LCD/LCD.c:76
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/LCD/LCD.c:76
     LCD_String(str);        /* Call LCD string function */
 }
 
@@ -462,18 +462,18 @@ c:\users\legion\.mplab\app-finder\apps\avr-gcc\v7.3.0\avr8-gnu-toolchain-win32_x
  1b8:	00 c0       	rjmp	.+0      	; 0x1ba <LCD_Clear+0x10>
  1ba:	00 00       	nop
 LCD_Clear():
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/LCD/LCD.c:78
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/LCD/LCD.c:78
     _delay_ms(2);
     LCD_Command (0x80);        /* Cursor at home position */
  1bc:	80 e8       	ldi	r24, 0x80	; 128
  1be:	0e 94 49 00 	call	0x92	; 0x92 <LCD_Command>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/LCD/LCD.c:79
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/LCD/LCD.c:79
 }
  1c2:	08 95       	ret
 
 000001c4 <Forward>:
 Forward():
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/Motors/Motors.c:44
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/Motors/Motors.c:44
     DIO_Pin_set(m_IN2);
 
     
@@ -492,107 +492,107 @@ C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/Motors/Motors.
 
 000001e6 <Turn_Right>:
 Turn_Right():
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/Motors/Motors.c:48
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/Motors/Motors.c:48
 
 void Turn_Right(void){
     
     DIO_Pin_set(m_IN3);
  1e6:	80 91 87 00 	lds	r24, 0x0087	; 0x800087 <m_IN3>
  1ea:	0e 94 7f 02 	call	0x4fe	; 0x4fe <DIO_Pin_set>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/Motors/Motors.c:49
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/Motors/Motors.c:49
     DIO_Pin_clear(m_IN4);
  1ee:	80 91 86 00 	lds	r24, 0x0086	; 0x800086 <__data_end>
  1f2:	0e 94 b8 02 	call	0x570	; 0x570 <DIO_Pin_clear>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/Motors/Motors.c:51
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/Motors/Motors.c:51
 
     DIO_Pin_clear(m_IN1);
  1f6:	80 91 89 00 	lds	r24, 0x0089	; 0x800089 <m_IN1>
  1fa:	0e 94 b8 02 	call	0x570	; 0x570 <DIO_Pin_clear>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/Motors/Motors.c:52
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/Motors/Motors.c:52
     DIO_Pin_set(m_IN2);
  1fe:	80 91 88 00 	lds	r24, 0x0088	; 0x800088 <m_IN2>
  202:	0e 94 7f 02 	call	0x4fe	; 0x4fe <DIO_Pin_set>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/Motors/Motors.c:53
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/Motors/Motors.c:53
 }
  206:	08 95       	ret
 
 00000208 <Turn_Left>:
 Turn_Left():
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/Motors/Motors.c:57
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/Motors/Motors.c:57
 
 void Turn_Left(void){
     
     DIO_Pin_set(m_IN1);
  208:	80 91 89 00 	lds	r24, 0x0089	; 0x800089 <m_IN1>
  20c:	0e 94 7f 02 	call	0x4fe	; 0x4fe <DIO_Pin_set>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/Motors/Motors.c:58
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/Motors/Motors.c:58
     DIO_Pin_clear(m_IN2);
  210:	80 91 88 00 	lds	r24, 0x0088	; 0x800088 <m_IN2>
  214:	0e 94 b8 02 	call	0x570	; 0x570 <DIO_Pin_clear>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/Motors/Motors.c:60
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/Motors/Motors.c:60
 
     DIO_Pin_clear(m_IN3);
  218:	80 91 87 00 	lds	r24, 0x0087	; 0x800087 <m_IN3>
  21c:	0e 94 b8 02 	call	0x570	; 0x570 <DIO_Pin_clear>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/Motors/Motors.c:61
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/Motors/Motors.c:61
     DIO_Pin_set(m_IN4);
  220:	80 91 86 00 	lds	r24, 0x0086	; 0x800086 <__data_end>
  224:	0e 94 7f 02 	call	0x4fe	; 0x4fe <DIO_Pin_set>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/Motors/Motors.c:63
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/Motors/Motors.c:63
 
 }
  228:	08 95       	ret
 
 0000022a <Stop>:
 Stop():
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/Motors/Motors.c:67
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/Motors/Motors.c:67
 
 void Stop(void){
     
     DIO_Pin_clear(m_IN1);
  22a:	80 91 89 00 	lds	r24, 0x0089	; 0x800089 <m_IN1>
  22e:	0e 94 b8 02 	call	0x570	; 0x570 <DIO_Pin_clear>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/Motors/Motors.c:68
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/Motors/Motors.c:68
     DIO_Pin_clear(m_IN2);
  232:	80 91 88 00 	lds	r24, 0x0088	; 0x800088 <m_IN2>
  236:	0e 94 b8 02 	call	0x570	; 0x570 <DIO_Pin_clear>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/Motors/Motors.c:71
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/Motors/Motors.c:71
 
     
     DIO_Pin_clear(m_IN3);
  23a:	80 91 87 00 	lds	r24, 0x0087	; 0x800087 <m_IN3>
  23e:	0e 94 b8 02 	call	0x570	; 0x570 <DIO_Pin_clear>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/Motors/Motors.c:72
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/Motors/Motors.c:72
     DIO_Pin_clear(m_IN4);
  242:	80 91 86 00 	lds	r24, 0x0086	; 0x800086 <__data_end>
  246:	0e 94 b8 02 	call	0x570	; 0x570 <DIO_Pin_clear>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/Motors/Motors.c:73
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/Motors/Motors.c:73
 }
  24a:	08 95       	ret
 
 0000024c <Motors_Set_Speed>:
 Motors_Set_Speed():
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/Motors/Motors.c:75
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/Motors/Motors.c:75
 
 void Motors_Set_Speed(uint16_t value){
  24c:	cf 93       	push	r28
  24e:	df 93       	push	r29
  250:	ec 01       	movw	r28, r24
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/Motors/Motors.c:76
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/Motors/Motors.c:76
     TIMER2_Duty_Cycle(value);
  252:	0e 94 8e 03 	call	0x71c	; 0x71c <TIMER2_Duty_Cycle>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/Motors/Motors.c:77
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/Motors/Motors.c:77
     TIMER0_Duty_Cycle(value);
  256:	ce 01       	movw	r24, r28
  258:	0e 94 40 03 	call	0x680	; 0x680 <TIMER0_Duty_Cycle>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/Motors/Motors.c:78
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/Motors/Motors.c:78
  25c:	df 91       	pop	r29
  25e:	cf 91       	pop	r28
  260:	08 95       	ret
 
 00000262 <Motors_Init>:
 Motors_Init():
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/Motors/Motors.c:7
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/Motors/Motors.c:7
 
 
 static DIO_Pin m_IN1, m_IN2, m_IN3, m_IN4;
@@ -607,68 +607,68 @@ void Motors_Init(DIO_Pin IN1, DIO_Pin IN2, DIO_Pin IN3, DIO_Pin IN4){
  26c:	16 2f       	mov	r17, r22
  26e:	d4 2f       	mov	r29, r20
  270:	c2 2f       	mov	r28, r18
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/Motors/Motors.c:9
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/Motors/Motors.c:9
     
     m_IN1 = IN1;
  272:	80 93 89 00 	sts	0x0089, r24	; 0x800089 <m_IN1>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/Motors/Motors.c:10
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/Motors/Motors.c:10
     m_IN2 = IN2;
  276:	60 93 88 00 	sts	0x0088, r22	; 0x800088 <m_IN2>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/Motors/Motors.c:11
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/Motors/Motors.c:11
     m_IN3 = IN3;
  27a:	40 93 87 00 	sts	0x0087, r20	; 0x800087 <m_IN3>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/Motors/Motors.c:12
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/Motors/Motors.c:12
     m_IN4 = IN4;
  27e:	20 93 86 00 	sts	0x0086, r18	; 0x800086 <__data_end>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/Motors/Motors.c:14
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/Motors/Motors.c:14
 
     DIO_Pin_init(DIO_PD7,DIO_Output);
  282:	61 e0       	ldi	r22, 0x01	; 1
  284:	8f e1       	ldi	r24, 0x1F	; 31
  286:	0e 94 fc 01 	call	0x3f8	; 0x3f8 <DIO_Pin_init>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/Motors/Motors.c:15
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/Motors/Motors.c:15
     DIO_Pin_init(DIO_PB3,DIO_Output);
  28a:	61 e0       	ldi	r22, 0x01	; 1
  28c:	8b e0       	ldi	r24, 0x0B	; 11
  28e:	0e 94 fc 01 	call	0x3f8	; 0x3f8 <DIO_Pin_init>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/Motors/Motors.c:16
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/Motors/Motors.c:16
     DIO_Pin_init(IN1, DIO_Output);
  292:	61 e0       	ldi	r22, 0x01	; 1
  294:	80 2f       	mov	r24, r16
  296:	0e 94 fc 01 	call	0x3f8	; 0x3f8 <DIO_Pin_init>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/Motors/Motors.c:17
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/Motors/Motors.c:17
     DIO_Pin_init(IN2, DIO_Output);
  29a:	61 e0       	ldi	r22, 0x01	; 1
  29c:	81 2f       	mov	r24, r17
  29e:	0e 94 fc 01 	call	0x3f8	; 0x3f8 <DIO_Pin_init>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/Motors/Motors.c:18
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/Motors/Motors.c:18
     DIO_Pin_init(IN3, DIO_Output);
  2a2:	61 e0       	ldi	r22, 0x01	; 1
  2a4:	8d 2f       	mov	r24, r29
  2a6:	0e 94 fc 01 	call	0x3f8	; 0x3f8 <DIO_Pin_init>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/Motors/Motors.c:19
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/Motors/Motors.c:19
     DIO_Pin_init(IN4, DIO_Output);
  2aa:	61 e0       	ldi	r22, 0x01	; 1
  2ac:	8c 2f       	mov	r24, r28
  2ae:	0e 94 fc 01 	call	0x3f8	; 0x3f8 <DIO_Pin_init>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/Motors/Motors.c:20
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/Motors/Motors.c:20
     TIMER0_Init(TIMER0_Pre_64, TIMER0_Fast_PWM, TIMER0_Non_Inverting_Fast_PWM);
  2b2:	40 e2       	ldi	r20, 0x20	; 32
  2b4:	68 e4       	ldi	r22, 0x48	; 72
  2b6:	83 e0       	ldi	r24, 0x03	; 3
  2b8:	0e 94 2f 03 	call	0x65e	; 0x65e <TIMER0_Init>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/Motors/Motors.c:21
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/Motors/Motors.c:21
     TIMER2_Init(TIMER2_Pre_64, TIMER2_Fast_PWM, TIMER2_Non_Inverting_Fast_PWM);
  2bc:	40 e2       	ldi	r20, 0x20	; 32
  2be:	68 e4       	ldi	r22, 0x48	; 72
  2c0:	84 e0       	ldi	r24, 0x04	; 4
  2c2:	0e 94 7d 03 	call	0x6fa	; 0x6fa <TIMER2_Init>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/Motors/Motors.c:22
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/Motors/Motors.c:22
     Motors_Set_Speed(0); 
  2c6:	90 e0       	ldi	r25, 0x00	; 0
  2c8:	80 e0       	ldi	r24, 0x00	; 0
  2ca:	0e 94 26 01 	call	0x24c	; 0x24c <Motors_Set_Speed>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/Motors/Motors.c:24
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/Motors/Motors.c:24
    
 }
  2ce:	df 91       	pop	r29
@@ -679,7 +679,7 @@ C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/Motors/Motors.
 
 000002d8 <Turn_Servo>:
 Turn_Servo():
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/SERVO/SERVO.c:18
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/SERVO/SERVO.c:18
 void Turn_Servo(uint16_t angle){
     if (angle > 180){
         angle = 180;
@@ -700,7 +700,7 @@ void Turn_Servo(uint16_t angle){
  2f0:	40 e0       	ldi	r20, 0x00	; 0
  2f2:	50 e0       	ldi	r21, 0x00	; 0
  2f4:	0e 94 90 04 	call	0x920	; 0x920 <__udivmodsi4>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/SERVO/SERVO.c:17
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/SERVO/SERVO.c:17
 
 void Turn_Servo(uint16_t angle){
     if (angle > 180){
@@ -711,41 +711,41 @@ void Turn_Servo(uint16_t angle){
  2fa:	39 4f       	sbci	r19, 0xF9	; 249
  2fc:	4f 4f       	sbci	r20, 0xFF	; 255
  2fe:	5f 4f       	sbci	r21, 0xFF	; 255
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/SERVO/SERVO.c:19
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/SERVO/SERVO.c:19
         ((uint32_t)angle * (SERVO_MAX_COUNTS - SERVO_MIN_COUNTS)) / 180UL;
     OCR1A = (uint16_t)counts;
  300:	3b bd       	out	0x2b, r19	; 43
  302:	2a bd       	out	0x2a, r18	; 42
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/SERVO/SERVO.c:20
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/SERVO/SERVO.c:20
 }
  304:	08 95       	ret
 
 00000306 <Servo_init>:
 Servo_init():
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/SERVO/SERVO.c:23
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/SERVO/SERVO.c:23
 
 void Servo_init(void){
     TIMER1_Set_Top((uint16_t)SERVO_TOP);   /* التردد 50Hz قبل تشغيل المؤقت */
  306:	8f e3       	ldi	r24, 0x3F	; 63
  308:	9c e9       	ldi	r25, 0x9C	; 156
  30a:	0e 94 7a 03 	call	0x6f4	; 0x6f4 <TIMER1_Set_Top>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/SERVO/SERVO.c:24
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/SERVO/SERVO.c:24
     Turn_Servo(90);                        /* زاوية ابتدائية قبل التشغيل */
  30e:	8a e5       	ldi	r24, 0x5A	; 90
  310:	90 e0       	ldi	r25, 0x00	; 0
  312:	0e 94 6c 01 	call	0x2d8	; 0x2d8 <Turn_Servo>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/SERVO/SERVO.c:25
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/SERVO/SERVO.c:25
     TIMER1A_Init(Mode_14, TIMER1_Pre_8, TIMER1_OCA_Non_Inverting_Fast_PWM);
  316:	40 e8       	ldi	r20, 0x80	; 128
  318:	62 e0       	ldi	r22, 0x02	; 2
  31a:	8e e0       	ldi	r24, 0x0E	; 14
  31c:	0e 94 58 03 	call	0x6b0	; 0x6b0 <TIMER1A_Init>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/SERVO/SERVO.c:26
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/SERVO/SERVO.c:26
  320:	08 95       	ret
 
 00000322 <ULTRASONIC_Init>:
 ULTRASONIC_Init():
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/ULTRASONIC/ULTRASONIC.c:13
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/ULTRASONIC/ULTRASONIC.c:13
 #define TIMEOUT_TICKS       60000UL   /* مهلة الانتظار بعدّات الحلقة */
 
 static DIO_Pin us_echo, us_trig;
@@ -753,36 +753,36 @@ static DIO_Pin us_echo, us_trig;
 void ULTRASONIC_Init(DIO_Pin Echo, DIO_Pin Trig){
     us_echo = Echo;
  322:	80 93 8b 00 	sts	0x008B, r24	; 0x80008b <us_echo>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/ULTRASONIC/ULTRASONIC.c:14
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/ULTRASONIC/ULTRASONIC.c:14
     us_trig = Trig;
  326:	60 93 8a 00 	sts	0x008A, r22	; 0x80008a <us_trig>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/ULTRASONIC/ULTRASONIC.c:15
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/ULTRASONIC/ULTRASONIC.c:15
     DIO_Pin_init(us_echo, DIO_Input);
  32a:	60 e0       	ldi	r22, 0x00	; 0
  32c:	0e 94 fc 01 	call	0x3f8	; 0x3f8 <DIO_Pin_init>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/ULTRASONIC/ULTRASONIC.c:16
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/ULTRASONIC/ULTRASONIC.c:16
     DIO_Pin_init(us_trig, DIO_Output);
  330:	61 e0       	ldi	r22, 0x01	; 1
  332:	80 91 8a 00 	lds	r24, 0x008A	; 0x80008a <us_trig>
  336:	0e 94 fc 01 	call	0x3f8	; 0x3f8 <DIO_Pin_init>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/ULTRASONIC/ULTRASONIC.c:17
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/ULTRASONIC/ULTRASONIC.c:17
     DIO_Pin_clear(us_trig);
  33a:	80 91 8a 00 	lds	r24, 0x008A	; 0x80008a <us_trig>
  33e:	0e 94 b8 02 	call	0x570	; 0x570 <DIO_Pin_clear>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/ULTRASONIC/ULTRASONIC.c:18
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/ULTRASONIC/ULTRASONIC.c:18
 }
  342:	08 95       	ret
 
 00000344 <ULTRASONIC_Reading>:
 ULTRASONIC_Reading():
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/ULTRASONIC/ULTRASONIC.c:20
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/ULTRASONIC/ULTRASONIC.c:20
 
 uint16_t ULTRASONIC_Reading(void){
  344:	0f 93       	push	r16
  346:	1f 93       	push	r17
  348:	cf 93       	push	r28
  34a:	df 93       	push	r29
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/ULTRASONIC/ULTRASONIC.c:26
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/ULTRASONIC/ULTRASONIC.c:26
     uint32_t timeout;
     uint16_t start, end;
     uint32_t diff;
@@ -804,7 +804,7 @@ c:\users\legion\.mplab\app-finder\apps\avr-gcc\v7.3.0\avr8-gnu-toolchain-win32_x
  358:	f1 f7       	brne	.-4      	; 0x356 <ULTRASONIC_Reading+0x12>
  35a:	00 c0       	rjmp	.+0      	; 0x35c <ULTRASONIC_Reading+0x18>
 ULTRASONIC_Reading():
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/ULTRASONIC/ULTRASONIC.c:28
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/ULTRASONIC/ULTRASONIC.c:28
     _delay_us(2);
     DIO_Pin_set(us_trig);
  35c:	80 91 8a 00 	lds	r24, 0x008A	; 0x80008a <us_trig>
@@ -816,12 +816,12 @@ c:\users\legion\.mplab\app-finder\apps\avr-gcc\v7.3.0\avr8-gnu-toolchain-win32_x
  368:	f1 f7       	brne	.-4      	; 0x366 <ULTRASONIC_Reading+0x22>
  36a:	00 00       	nop
 ULTRASONIC_Reading():
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/ULTRASONIC/ULTRASONIC.c:30
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/ULTRASONIC/ULTRASONIC.c:30
     _delay_us(10);
     DIO_Pin_clear(us_trig);
  36c:	80 91 8a 00 	lds	r24, 0x008A	; 0x80008a <us_trig>
  370:	0e 94 b8 02 	call	0x570	; 0x570 <DIO_Pin_clear>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/ULTRASONIC/ULTRASONIC.c:34
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/ULTRASONIC/ULTRASONIC.c:34
 
     /* 2) انتظر ارتفاع Echo (مع مهلة) */
     timeout = TIMEOUT_TICKS;
@@ -833,7 +833,7 @@ C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/ULTRASONIC/ULT
  380:	81 11       	cpse	r24, r1
  382:	08 c0       	rjmp	.+16     	; 0x394 <ULTRASONIC_Reading+0x50>
  384:	21 96       	adiw	r28, 0x01	; 1
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/ULTRASONIC/ULTRASONIC.c:35
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/ULTRASONIC/ULTRASONIC.c:35
         if (--timeout == 0) return ULTRASONIC_NO_ECHO;
  386:	c0 36       	cpi	r28, 0x60	; 96
  388:	8a ee       	ldi	r24, 0xEA	; 234
@@ -842,12 +842,12 @@ C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/ULTRASONIC/ULT
  38e:	8f ef       	ldi	r24, 0xFF	; 255
  390:	9f ef       	ldi	r25, 0xFF	; 255
  392:	22 c0       	rjmp	.+68     	; 0x3d8 <ULTRASONIC_Reading+0x94>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/ULTRASONIC/ULTRASONIC.c:37
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/ULTRASONIC/ULTRASONIC.c:37
     }
     start = TCNT1;                      /* بداية النبضة */
  394:	0c b5       	in	r16, 0x2c	; 44
  396:	1d b5       	in	r17, 0x2d	; 45
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/ULTRASONIC/ULTRASONIC.c:41
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/ULTRASONIC/ULTRASONIC.c:41
 
     /* 3) انتظر نزول Echo (مع مهلة) */
     timeout = TIMEOUT_TICKS;
@@ -859,7 +859,7 @@ C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/ULTRASONIC/ULT
  3a4:	81 30       	cpi	r24, 0x01	; 1
  3a6:	41 f4       	brne	.+16     	; 0x3b8 <ULTRASONIC_Reading+0x74>
  3a8:	21 96       	adiw	r28, 0x01	; 1
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/ULTRASONIC/ULTRASONIC.c:42
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/ULTRASONIC/ULTRASONIC.c:42
         if (--timeout == 0) return ULTRASONIC_NO_ECHO;
  3aa:	c0 36       	cpi	r28, 0x60	; 96
  3ac:	8a ee       	ldi	r24, 0xEA	; 234
@@ -868,24 +868,24 @@ C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/ULTRASONIC/ULT
  3b2:	8f ef       	ldi	r24, 0xFF	; 255
  3b4:	9f ef       	ldi	r25, 0xFF	; 255
  3b6:	10 c0       	rjmp	.+32     	; 0x3d8 <ULTRASONIC_Reading+0x94>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/ULTRASONIC/ULTRASONIC.c:44
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/ULTRASONIC/ULTRASONIC.c:44
     }
     end = TCNT1;                        /* نهاية النبضة */
  3b8:	6c b5       	in	r22, 0x2c	; 44
  3ba:	7d b5       	in	r23, 0x2d	; 45
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/ULTRASONIC/ULTRASONIC.c:47
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/ULTRASONIC/ULTRASONIC.c:47
 
     /* 4) الفرق بالعدّات مع معالجة لفّة العدّاد */
     if (end >= start) diff = end - start;
  3bc:	60 17       	cp	r22, r16
  3be:	71 07       	cpc	r23, r17
  3c0:	80 f0       	brcs	.+32     	; 0x3e2 <ULTRASONIC_Reading+0x9e>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/ULTRASONIC/ULTRASONIC.c:47 (discriminator 1)
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/ULTRASONIC/ULTRASONIC.c:47 (discriminator 1)
  3c2:	60 1b       	sub	r22, r16
  3c4:	71 0b       	sbc	r23, r17
  3c6:	90 e0       	ldi	r25, 0x00	; 0
  3c8:	80 e0       	ldi	r24, 0x00	; 0
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/ULTRASONIC/ULTRASONIC.c:52
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/ULTRASONIC/ULTRASONIC.c:52
     else              diff = (TIMER1_TOP_PLUS_1 - start) + end;
 
     /* 5) كل عدّة = 0.5us ، المسافة(سم) = الزمن(us) / 58 */
@@ -897,13 +897,13 @@ C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/ULTRASONIC/ULT
  3d0:	50 e0       	ldi	r21, 0x00	; 0
  3d2:	0e 94 90 04 	call	0x920	; 0x920 <__udivmodsi4>
  3d6:	c9 01       	movw	r24, r18
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/ULTRASONIC/ULTRASONIC.c:53
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/ULTRASONIC/ULTRASONIC.c:53
  3d8:	df 91       	pop	r29
  3da:	cf 91       	pop	r28
  3dc:	1f 91       	pop	r17
  3de:	0f 91       	pop	r16
  3e0:	08 95       	ret
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/ULTRASONIC/ULTRASONIC.c:48
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/HAL/ULTRASONIC/ULTRASONIC.c:48
     }
     end = TCNT1;                        /* نهاية النبضة */
 
@@ -924,7 +924,7 @@ C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/HAL/ULTRASONIC/ULT
 
 000003f8 <DIO_Pin_init>:
 DIO_Pin_init():
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/MCAL/DIO/DIO.C:105
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/MCAL/DIO/DIO.C:105
             PORTD ^= (1 << pin_number);
             break;
         default:
@@ -1197,13 +1197,13 @@ DIO_Pin_clear():
 
 000005fa <DIO_Pin_read>:
 DIO_Pin_read():
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/MCAL/DIO/DIO.C:108
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/MCAL/DIO/DIO.C:108
 DIO_State DIO_Pin_read(DIO_Pin pin){
     uint8_t port = pin / 8;
     uint8_t pin_number = pin % 8;
  5fa:	28 2f       	mov	r18, r24
  5fc:	27 70       	andi	r18, 0x07	; 7
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/MCAL/DIO/DIO.C:107
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/MCAL/DIO/DIO.C:107
         default:
             break;
     }
@@ -1213,7 +1213,7 @@ DIO_State DIO_Pin_read(DIO_Pin pin){
  5fe:	86 95       	lsr	r24
  600:	86 95       	lsr	r24
  602:	86 95       	lsr	r24
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/MCAL/DIO/DIO.C:109
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/MCAL/DIO/DIO.C:109
     uint8_t pin_number = pin % 8;
     switch (port){
  604:	81 30       	cpi	r24, 0x01	; 1
@@ -1223,7 +1223,7 @@ C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/MCAL/DIO/DIO.C:109
  60c:	b1 f0       	breq	.+44     	; 0x63a <DIO_Pin_read+0x40>
  60e:	83 30       	cpi	r24, 0x03	; 3
  610:	e9 f0       	breq	.+58     	; 0x64c <DIO_Pin_read+0x52>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/MCAL/DIO/DIO.C:119
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/MCAL/DIO/DIO.C:119
         case 2: // PORTC
             return (PINC & (1 << pin_number)) ? DIO_High : DIO_Low;
         case 3: // PORTD
@@ -1231,12 +1231,12 @@ C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/MCAL/DIO/DIO.C:119
         default:
             return DIO_Low; 
  612:	80 e0       	ldi	r24, 0x00	; 0
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/MCAL/DIO/DIO.C:122
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/MCAL/DIO/DIO.C:122
     }
 
 }
  614:	08 95       	ret
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/MCAL/DIO/DIO.C:111
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/MCAL/DIO/DIO.C:111
 DIO_State DIO_Pin_read(DIO_Pin pin){
     uint8_t port = pin / 8;
     uint8_t pin_number = pin % 8;
@@ -1252,7 +1252,7 @@ DIO_State DIO_Pin_read(DIO_Pin pin){
  622:	e2 f7       	brpl	.-8      	; 0x61c <DIO_Pin_read+0x22>
  624:	81 70       	andi	r24, 0x01	; 1
  626:	08 95       	ret
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/MCAL/DIO/DIO.C:113
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/MCAL/DIO/DIO.C:113
         case 1: // PORTB
             return (PINB & (1 << pin_number)) ? DIO_High : DIO_Low;
  628:	86 b3       	in	r24, 0x16	; 22
@@ -1264,7 +1264,7 @@ C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/MCAL/DIO/DIO.C:113
  634:	e2 f7       	brpl	.-8      	; 0x62e <DIO_Pin_read+0x34>
  636:	81 70       	andi	r24, 0x01	; 1
  638:	08 95       	ret
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/MCAL/DIO/DIO.C:115
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/MCAL/DIO/DIO.C:115
         case 2: // PORTC
             return (PINC & (1 << pin_number)) ? DIO_High : DIO_Low;
  63a:	83 b3       	in	r24, 0x13	; 19
@@ -1276,7 +1276,7 @@ C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/MCAL/DIO/DIO.C:115
  646:	e2 f7       	brpl	.-8      	; 0x640 <DIO_Pin_read+0x46>
  648:	81 70       	andi	r24, 0x01	; 1
  64a:	08 95       	ret
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/MCAL/DIO/DIO.C:117
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/MCAL/DIO/DIO.C:117
         case 3: // PORTD
             return (PIND & (1 << pin_number)) ? DIO_High : DIO_Low;
  64c:	80 b3       	in	r24, 0x10	; 16
@@ -1291,7 +1291,7 @@ C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/MCAL/DIO/DIO.C:117
 
 0000065e <TIMER0_Init>:
 TIMER0_Init():
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/MCAL/TIMER/TIMER0/TIMER0.c:22
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/MCAL/TIMER/TIMER0/TIMER0.c:22
 }
 
 void Set_TIMER0_Compare_OUT(TIMER0_Compare_Output_Mode value){
@@ -1317,7 +1317,7 @@ void Set_TIMER0_Compare_OUT(TIMER0_Compare_Output_Mode value){
 
 00000680 <TIMER0_Duty_Cycle>:
 TIMER0_Duty_Cycle():
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/MCAL/TIMER/TIMER0/TIMER0.c:26
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/MCAL/TIMER/TIMER0/TIMER0.c:26
 
 
 void TIMER0_Duty_Cycle(uint16_t value){ // put here % 
@@ -1325,7 +1325,7 @@ void TIMER0_Duty_Cycle(uint16_t value){ // put here %
  680:	85 36       	cpi	r24, 0x65	; 101
  682:	91 05       	cpc	r25, r1
  684:	90 f4       	brcc	.+36     	; 0x6aa <TIMER0_Duty_Cycle+0x2a>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/MCAL/TIMER/TIMER0/TIMER0.c:30
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/MCAL/TIMER/TIMER0/TIMER0.c:30
         OCR0 = 255 ;
     }else {
     
@@ -1346,11 +1346,11 @@ C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/MCAL/TIMER/TIMER0/
  6a2:	96 95       	lsr	r25
  6a4:	87 95       	ror	r24
  6a6:	8c bf       	out	0x3c, r24	; 60
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/MCAL/TIMER/TIMER0/TIMER0.c:32
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/MCAL/TIMER/TIMER0/TIMER0.c:32
     }
 }
  6a8:	08 95       	ret
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/MCAL/TIMER/TIMER0/TIMER0.c:27
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/MCAL/TIMER/TIMER0/TIMER0.c:27
 }
 
 
@@ -1363,7 +1363,7 @@ void TIMER0_Duty_Cycle(uint16_t value){ // put here %
 
 000006b0 <TIMER1A_Init>:
 TIMER1A_Init():
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/MCAL/TIMER/TIMER1/TIMER1.c:59
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/MCAL/TIMER/TIMER1/TIMER1.c:59
 
 }
 }
@@ -1406,7 +1406,7 @@ void TIMER1B_Duty_cycle(uint16_t value){
 
 000006f4 <TIMER1_Set_Top>:
 TIMER1_Set_Top():
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/MCAL/TIMER/TIMER1/TIMER1.c:66
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/MCAL/TIMER/TIMER1/TIMER1.c:66
         OCR1B = (value * ICR1) / 100;
     }
 }
@@ -1415,12 +1415,12 @@ void TIMER1_Set_Top (uint16_t value){
     ICR1 = value ;
  6f4:	97 bd       	out	0x27, r25	; 39
  6f6:	86 bd       	out	0x26, r24	; 38
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/MCAL/TIMER/TIMER1/TIMER1.c:67
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/MCAL/TIMER/TIMER1/TIMER1.c:67
  6f8:	08 95       	ret
 
 000006fa <TIMER2_Init>:
 TIMER2_Init():
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/MCAL/TIMER/TIMER2/TIMER2.c:19
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/MCAL/TIMER/TIMER2/TIMER2.c:19
     TCCR2 = (TCCR2 & 0xB7) | value;
 }
 
@@ -1446,14 +1446,14 @@ void Set_TIMER2_Compare_OUT(TIMER2_Compare_Output_Mode value) {
 
 0000071c <TIMER2_Duty_Cycle>:
 TIMER2_Duty_Cycle():
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/MCAL/TIMER/TIMER2/TIMER2.c:22
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/MCAL/TIMER/TIMER2/TIMER2.c:22
 
 void TIMER2_Duty_Cycle(uint16_t value) {
     if (value > 100) {
  71c:	85 36       	cpi	r24, 0x65	; 101
  71e:	91 05       	cpc	r25, r1
  720:	90 f4       	brcc	.+36     	; 0x746 <TIMER2_Duty_Cycle+0x2a>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/MCAL/TIMER/TIMER2/TIMER2.c:25
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/MCAL/TIMER/TIMER2/TIMER2.c:25
         OCR2 = 255;
     } else {
         OCR2 = (value * 255) / 100;
@@ -1473,10 +1473,10 @@ C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/MCAL/TIMER/TIMER2/
  73e:	96 95       	lsr	r25
  740:	87 95       	ror	r24
  742:	83 bd       	out	0x23, r24	; 35
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/MCAL/TIMER/TIMER2/TIMER2.c:27
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/MCAL/TIMER/TIMER2/TIMER2.c:27
     }
  744:	08 95       	ret
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/MCAL/TIMER/TIMER2/TIMER2.c:23
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/MCAL/TIMER/TIMER2/TIMER2.c:23
     TCCR2 = (TCCR2 & 0xCF) | value;
 }
 
@@ -1489,7 +1489,7 @@ void TIMER2_Duty_Cycle(uint16_t value) {
 
 0000074c <main>:
 main():
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/main.c:29
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/main.c:29
 
     uint16_t dist_R = 0 ;
     uint16_t dist_L = 0 ;
@@ -1497,36 +1497,36 @@ C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/main.c:29
 
     LCD_Init();
  74c:	0e 94 8b 00 	call	0x116	; 0x116 <LCD_Init>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/main.c:30
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/main.c:30
     Servo_init();                      
  750:	0e 94 83 01 	call	0x306	; 0x306 <Servo_init>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/main.c:31
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/main.c:31
     Turn_Servo(90);                     
  754:	8a e5       	ldi	r24, 0x5A	; 90
  756:	90 e0       	ldi	r25, 0x00	; 0
  758:	0e 94 6c 01 	call	0x2d8	; 0x2d8 <Turn_Servo>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/main.c:32
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/main.c:32
     ULTRASONIC_Init(DIO_PD3, DIO_PD4);
  75c:	6c e1       	ldi	r22, 0x1C	; 28
  75e:	8b e1       	ldi	r24, 0x1B	; 27
  760:	0e 94 91 01 	call	0x322	; 0x322 <ULTRASONIC_Init>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/main.c:33
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/main.c:33
     LCD_Clear();
  764:	0e 94 d5 00 	call	0x1aa	; 0x1aa <LCD_Clear>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/main.c:34
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/main.c:34
     Motors_Init(DIO_PA0, DIO_PA1, DIO_PA2, DIO_PA3);
  768:	23 e0       	ldi	r18, 0x03	; 3
  76a:	42 e0       	ldi	r20, 0x02	; 2
  76c:	61 e0       	ldi	r22, 0x01	; 1
  76e:	80 e0       	ldi	r24, 0x00	; 0
  770:	0e 94 31 01 	call	0x262	; 0x262 <Motors_Init>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/main.c:35
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/main.c:35
     Motors_Set_Speed(100); // takes % 
  774:	84 e6       	ldi	r24, 0x64	; 100
  776:	90 e0       	ldi	r25, 0x00	; 0
  778:	0e 94 26 01 	call	0x24c	; 0x24c <Motors_Set_Speed>
  77c:	bb c0       	rjmp	.+374    	; 0x8f4 <__stack+0x95>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/main.c:47
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/main.c:47
             LCD_Clear();
             _delay_ms(2);
             LCD_String_xy (0 , 0 , "Forward");
@@ -1534,7 +1534,7 @@ C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/main.c:47
         else if (dist < 35) {
             Stop();
  77e:	0e 94 15 01 	call	0x22a	; 0x22a <Stop>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/main.c:48
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/main.c:48
             LCD_Clear();
  782:	0e 94 d5 00 	call	0x1aa	; 0x1aa <LCD_Clear>
 _delay_ms():
@@ -1555,7 +1555,7 @@ c:\users\legion\.mplab\app-finder\apps\avr-gcc\v7.3.0\avr8-gnu-toolchain-win32_x
  794:	00 c0       	rjmp	.+0      	; 0x796 <main+0x4a>
  796:	00 00       	nop
 main():
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/main.c:50
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/main.c:50
             _delay_ms(20);
             LCD_String_xy (0 , 0 , "Stop");
  798:	48 e6       	ldi	r20, 0x68	; 104
@@ -1563,14 +1563,14 @@ C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/main.c:50
  79c:	60 e0       	ldi	r22, 0x00	; 0
  79e:	80 e0       	ldi	r24, 0x00	; 0
  7a0:	0e 94 b8 00 	call	0x170	; 0x170 <LCD_String_xy>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/main.c:51
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/main.c:51
             LCD_String_xy (1 , 0 , "Checking around");
  7a4:	4d e6       	ldi	r20, 0x6D	; 109
  7a6:	50 e0       	ldi	r21, 0x00	; 0
  7a8:	60 e0       	ldi	r22, 0x00	; 0
  7aa:	81 e0       	ldi	r24, 0x01	; 1
  7ac:	0e 94 b8 00 	call	0x170	; 0x170 <LCD_String_xy>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/main.c:52
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/main.c:52
             Turn_Servo(0);
  7b0:	90 e0       	ldi	r25, 0x00	; 0
  7b2:	80 e0       	ldi	r24, 0x00	; 0
@@ -1587,16 +1587,16 @@ c:\users\legion\.mplab\app-finder\apps\avr-gcc\v7.3.0\avr8-gnu-toolchain-win32_x
  7c6:	00 c0       	rjmp	.+0      	; 0x7c8 <main+0x7c>
  7c8:	00 00       	nop
 main():
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/main.c:54
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/main.c:54
             _delay_ms(500);
             dist_R = ULTRASONIC_Reading() ;
  7ca:	0e 94 a2 01 	call	0x344	; 0x344 <ULTRASONIC_Reading>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/main.c:55
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/main.c:55
             if (dist_R < 35){
  7ce:	83 97       	sbiw	r24, 0x23	; 35
  7d0:	08 f0       	brcs	.+2      	; 0x7d4 <main+0x88>
  7d2:	67 c0       	rjmp	.+206    	; 0x8a2 <__stack+0x43>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/main.c:56
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/main.c:56
                 Turn_Servo(180);
  7d4:	84 eb       	ldi	r24, 0xB4	; 180
  7d6:	90 e0       	ldi	r25, 0x00	; 0
@@ -1613,15 +1613,15 @@ c:\users\legion\.mplab\app-finder\apps\avr-gcc\v7.3.0\avr8-gnu-toolchain-win32_x
  7ea:	00 c0       	rjmp	.+0      	; 0x7ec <main+0xa0>
  7ec:	00 00       	nop
 main():
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/main.c:58
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/main.c:58
                 _delay_ms(500);
                 dist_L = ULTRASONIC_Reading() ;
  7ee:	0e 94 a2 01 	call	0x344	; 0x344 <ULTRASONIC_Reading>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/main.c:59
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/main.c:59
                 if (dist_L < 35){
  7f2:	83 97       	sbiw	r24, 0x23	; 35
  7f4:	58 f5       	brcc	.+86     	; 0x84c <__DATA_REGION_LENGTH__+0x4c>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/main.c:60
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/main.c:60
                     Turn_Servo(90);
  7f6:	8a e5       	ldi	r24, 0x5A	; 90
  7f8:	90 e0       	ldi	r25, 0x00	; 0
@@ -1638,20 +1638,20 @@ c:\users\legion\.mplab\app-finder\apps\avr-gcc\v7.3.0\avr8-gnu-toolchain-win32_x
  80c:	00 c0       	rjmp	.+0      	; 0x80e <__DATA_REGION_LENGTH__+0xe>
  80e:	00 00       	nop
 main():
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/main.c:62
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/main.c:62
                     _delay_ms(500);
                     dist = ULTRASONIC_Reading() ;
  810:	0e 94 a2 01 	call	0x344	; 0x344 <ULTRASONIC_Reading>
  814:	ec 01       	movw	r28, r24
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/main.c:63
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/main.c:63
                     LCD_Clear();
  816:	0e 94 d5 00 	call	0x1aa	; 0x1aa <LCD_Clear>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/main.c:64
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/main.c:64
                     while (dist < 35){
  81a:	a3 97       	sbiw	r28, 0x23	; 35
  81c:	08 f0       	brcs	.+2      	; 0x820 <__DATA_REGION_LENGTH__+0x20>
  81e:	6a c0       	rjmp	.+212    	; 0x8f4 <__stack+0x95>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/main.c:66
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/main.c:66
                         
                         LCD_String_xy(0,0,"Turning");
  820:	4d e7       	ldi	r20, 0x7D	; 125
@@ -1659,7 +1659,7 @@ C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/main.c:66
  824:	60 e0       	ldi	r22, 0x00	; 0
  826:	80 e0       	ldi	r24, 0x00	; 0
  828:	0e 94 b8 00 	call	0x170	; 0x170 <LCD_String_xy>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/main.c:67
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/main.c:67
                         Turn_Right();
  82c:	0e 94 f3 00 	call	0x1e6	; 0x1e6 <Turn_Right>
 _delay_ms():
@@ -1674,11 +1674,11 @@ c:\users\legion\.mplab\app-finder\apps\avr-gcc\v7.3.0\avr8-gnu-toolchain-win32_x
  83e:	00 c0       	rjmp	.+0      	; 0x840 <__DATA_REGION_LENGTH__+0x40>
  840:	00 00       	nop
 main():
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/main.c:69
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/main.c:69
                         _delay_ms(100);
                         dist = ULTRASONIC_Reading();
  842:	0e 94 a2 01 	call	0x344	; 0x344 <ULTRASONIC_Reading>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/main.c:64
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/main.c:64
                 if (dist_L < 35){
                     Turn_Servo(90);
                     _delay_ms(500);
@@ -1688,7 +1688,7 @@ C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/main.c:64
  846:	83 97       	sbiw	r24, 0x23	; 35
  848:	58 f3       	brcs	.-42     	; 0x820 <__DATA_REGION_LENGTH__+0x20>
  84a:	54 c0       	rjmp	.+168    	; 0x8f4 <__stack+0x95>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/main.c:72
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/main.c:72
                         Turn_Right();
                         _delay_ms(100);
                         dist = ULTRASONIC_Reading();
@@ -1710,20 +1710,20 @@ c:\users\legion\.mplab\app-finder\apps\avr-gcc\v7.3.0\avr8-gnu-toolchain-win32_x
  862:	00 c0       	rjmp	.+0      	; 0x864 <__stack+0x5>
  864:	00 00       	nop
 main():
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/main.c:74
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/main.c:74
                     _delay_ms(500);
                     dist = ULTRASONIC_Reading() ;
  866:	0e 94 a2 01 	call	0x344	; 0x344 <ULTRASONIC_Reading>
  86a:	ec 01       	movw	r28, r24
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/main.c:75
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/main.c:75
                     LCD_Clear();
  86c:	0e 94 d5 00 	call	0x1aa	; 0x1aa <LCD_Clear>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/main.c:76
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/main.c:76
                     while (dist < 35){
  870:	a3 97       	sbiw	r28, 0x23	; 35
  872:	08 f0       	brcs	.+2      	; 0x876 <__stack+0x17>
  874:	3f c0       	rjmp	.+126    	; 0x8f4 <__stack+0x95>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/main.c:78
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/main.c:78
                         
                         LCD_String_xy(0,0,"Turning");
  876:	4d e7       	ldi	r20, 0x7D	; 125
@@ -1731,7 +1731,7 @@ C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/main.c:78
  87a:	60 e0       	ldi	r22, 0x00	; 0
  87c:	80 e0       	ldi	r24, 0x00	; 0
  87e:	0e 94 b8 00 	call	0x170	; 0x170 <LCD_String_xy>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/main.c:79
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/main.c:79
                         Turn_Left();
  882:	0e 94 04 01 	call	0x208	; 0x208 <Turn_Left>
 _delay_ms():
@@ -1746,11 +1746,11 @@ c:\users\legion\.mplab\app-finder\apps\avr-gcc\v7.3.0\avr8-gnu-toolchain-win32_x
  894:	00 c0       	rjmp	.+0      	; 0x896 <__stack+0x37>
  896:	00 00       	nop
 main():
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/main.c:81
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/main.c:81
                         _delay_ms(100);
                         dist = ULTRASONIC_Reading();
  898:	0e 94 a2 01 	call	0x344	; 0x344 <ULTRASONIC_Reading>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/main.c:76
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/main.c:76
                 }else if (dist_L >= 35 || dist_L == 0xFFFF){
                     Turn_Servo(90);
                     _delay_ms(500);
@@ -1760,7 +1760,7 @@ C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/main.c:76
  89c:	83 97       	sbiw	r24, 0x23	; 35
  89e:	58 f3       	brcs	.-42     	; 0x876 <__stack+0x17>
  8a0:	29 c0       	rjmp	.+82     	; 0x8f4 <__stack+0x95>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/main.c:86
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/main.c:86
                         dist = ULTRASONIC_Reading();
                     }
                 }
@@ -1782,19 +1782,19 @@ c:\users\legion\.mplab\app-finder\apps\avr-gcc\v7.3.0\avr8-gnu-toolchain-win32_x
  8b8:	00 c0       	rjmp	.+0      	; 0x8ba <__stack+0x5b>
  8ba:	00 00       	nop
 main():
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/main.c:88
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/main.c:88
                 _delay_ms(500);
                 dist = ULTRASONIC_Reading() ;
  8bc:	0e 94 a2 01 	call	0x344	; 0x344 <ULTRASONIC_Reading>
  8c0:	ec 01       	movw	r28, r24
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/main.c:89
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/main.c:89
                 LCD_Clear();
  8c2:	0e 94 d5 00 	call	0x1aa	; 0x1aa <LCD_Clear>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/main.c:90
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/main.c:90
                 while(dist < 35 ){
  8c6:	a3 97       	sbiw	r28, 0x23	; 35
  8c8:	a8 f4       	brcc	.+42     	; 0x8f4 <__stack+0x95>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/main.c:92
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/main.c:92
                     
                     LCD_String_xy(0,0,"Turning");
  8ca:	4d e7       	ldi	r20, 0x7D	; 125
@@ -1802,7 +1802,7 @@ C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/main.c:92
  8ce:	60 e0       	ldi	r22, 0x00	; 0
  8d0:	80 e0       	ldi	r24, 0x00	; 0
  8d2:	0e 94 b8 00 	call	0x170	; 0x170 <LCD_String_xy>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/main.c:93
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/main.c:93
                     Turn_Right();
  8d6:	0e 94 f3 00 	call	0x1e6	; 0x1e6 <Turn_Right>
 _delay_ms():
@@ -1817,11 +1817,11 @@ c:\users\legion\.mplab\app-finder\apps\avr-gcc\v7.3.0\avr8-gnu-toolchain-win32_x
  8e8:	00 c0       	rjmp	.+0      	; 0x8ea <__stack+0x8b>
  8ea:	00 00       	nop
 main():
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/main.c:95
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/main.c:95
                     _delay_ms(100);
                     dist = ULTRASONIC_Reading();
  8ec:	0e 94 a2 01 	call	0x344	; 0x344 <ULTRASONIC_Reading>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/main.c:90
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/main.c:90
             }else if (dist_R >= 35 || dist_R == 0xFFFF){
                 Turn_Servo(90);
                 _delay_ms(500);
@@ -1830,7 +1830,7 @@ C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/main.c:90
                 while(dist < 35 ){
  8f0:	83 97       	sbiw	r24, 0x23	; 35
  8f2:	58 f3       	brcs	.-42     	; 0x8ca <__stack+0x6b>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/main.c:39
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/main.c:39
     Motors_Init(DIO_PA0, DIO_PA1, DIO_PA2, DIO_PA3);
     Motors_Set_Speed(100); // takes % 
 
@@ -1838,15 +1838,15 @@ C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/main.c:39
         
         dist = ULTRASONIC_Reading() ;
  8f4:	0e 94 a2 01 	call	0x344	; 0x344 <ULTRASONIC_Reading>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/main.c:40
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/main.c:40
         if (dist >= 35 || dist == 0xFFFF){
  8f8:	83 97       	sbiw	r24, 0x23	; 35
  8fa:	08 f4       	brcc	.+2      	; 0x8fe <__stack+0x9f>
  8fc:	40 cf       	rjmp	.-384    	; 0x77e <main+0x32>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/main.c:41
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/main.c:41
             Forward();
  8fe:	0e 94 e2 00 	call	0x1c4	; 0x1c4 <Forward>
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/main.c:42
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/main.c:42
             LCD_Clear();
  902:	0e 94 d5 00 	call	0x1aa	; 0x1aa <LCD_Clear>
 _delay_ms():
@@ -1858,7 +1858,7 @@ c:\users\legion\.mplab\app-finder\apps\avr-gcc\v7.3.0\avr8-gnu-toolchain-win32_x
  90e:	00 c0       	rjmp	.+0      	; 0x910 <__stack+0xb1>
  910:	00 00       	nop
 main():
-C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car/main.c:44
+C:/Users/LEGION/Desktop/all in one/Emb/Project/Autonomous_Car(firmware)/main.c:44
             _delay_ms(2);
             LCD_String_xy (0 , 0 , "Forward");
  912:	40 e6       	ldi	r20, 0x60	; 96

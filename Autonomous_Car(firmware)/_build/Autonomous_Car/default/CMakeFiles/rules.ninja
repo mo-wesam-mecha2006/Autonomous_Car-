@@ -24,7 +24,7 @@ rule C_COMPILER__Autonomous_Car_default_default_AVR_GCC_compile_unscanned_
 #############################################
 # Rule for linking C executable.
 
-rule C_EXECUTABLE_LINKER__Autonomous_Car_default_image_6jFJxbEB_
+rule C_EXECUTABLE_LINKER__Autonomous_Car_default_image_jKdng7w1_
   command = cmd.exe /C "$PRE_LINK && C:\Users\LEGION\.mplab\app-finder\apps\avr-gcc\v7.3.0\avr8-gnu-toolchain-win32_x86_64\bin\avr-gcc.exe $FLAGS $LINK_FLAGS $in -o $TARGET_FILE $LINK_PATH $LINK_LIBRARIES && $POST_BUILD"
   description = Linking C executable $TARGET_FILE
   restat = $RESTAT
@@ -42,7 +42,7 @@ rule CUSTOM_COMMAND
 # Rule for re-running cmake.
 
 rule RERUN_CMAKE
-  command = C:\Users\LEGION\.mplab\app-finder\apps\cmake\v4.4.3\cmake-4.4.3-windows-x86_64\bin\cmake.exe --regenerate-during-build -S"C:\Users\LEGION\Desktop\all in one\Emb\Project\Autonomous_Car\cmake\Autonomous_Car\default" -B"C:\Users\LEGION\Desktop\all in one\Emb\Project\Autonomous_Car\_build\Autonomous_Car\default"
+  command = C:\Users\LEGION\.mplab\app-finder\apps\cmake\v4.4.3\cmake-4.4.3-windows-x86_64\bin\cmake.exe --regenerate-during-build -S"C:\Users\LEGION\Desktop\all in one\Emb\Project\Autonomous_Car(firmware)\cmake\Autonomous_Car\default" -B"C:\Users\LEGION\Desktop\all in one\Emb\Project\Autonomous_Car(firmware)\_build\Autonomous_Car\default"
   description = Re-running CMake...
   generator = 1
 
