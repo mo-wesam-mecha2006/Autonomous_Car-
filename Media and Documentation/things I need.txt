@@ -8,19 +8,13 @@
 
 5- 2*lithium batteries  (18650)
 
-6- charging module ( 
-
-7- TIMER1 -> ECHO / BOTH TIMER0 and TIEMR2 for Motors 
 
 #############################################
 
 
 libraries :
 
-DIO(done) , ADC(done) , Ultrasonic ,  motors , LCD(done)  , LED (done) 
+DIO(done) , ADC(done) , Ultrasonic(done),  motors(done) , LCD(done)  , LED (done) 
 
 
-git add .
-git commit -m "وصف التعديل اللي عملته"
-git push
 
